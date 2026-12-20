@@ -144,6 +144,7 @@ section[id] { scroll-margin-top: 72px; }
 .logo-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.5rem 3rem; margin-top: 4rem; padding: 1.75rem 1rem; border-radius: 28px; background: var(--surface); }
 .logo-band img { width: auto; height: 3.5rem; max-width: 190px; object-fit: contain; }
 .logo-band img.logo-tall { height: 76px; }
+.logo-band img.logo-safran { height: 2.5rem; }
 @media (max-width: 760px) {
   .about-grid { grid-template-columns: 1fr; gap: 1.6rem; justify-items: center; }
   .about-txt { text-align: center; }
