@@ -17,34 +17,34 @@ window.PROJECTS = [
       title: "Température des freins de l'A320 en service",
       excerpt: "Modèle thermique à 14 nœuds, calibré sur vol d'essai puis appliqué à des journées de vols commerciaux d’A320.",
       meta: "Mémoire de recherche, Airbus, Safran & Cranfield · mai à août 2026",
-      situation: "Airbus souhaite estimer la température des freins carbone de l'A320 tout au long d'une journée d'exploitation, à partir des seules données enregistrées sur des vols commerciaux en service. Mémoire de recherche mené à Cranfield University avec Airbus et Safran.",
-      task: "Développer un modèle de prédiction complet sur les données de vols commerciaux d'A320 : un capteur de température échantillonné toutes les 30 secondes, et aucune mesure de couple de freinage, l'énergie devant être reconstruite par la cinématique.",
+      situation: "Airbus veut connaître la température des freins carbone de l'A320 tout au long d'une journée d'exploitation, en s'appuyant uniquement sur les données enregistrées pendant les vols commerciaux. Mémoire de recherche mené à Cranfield University avec Airbus et Safran.",
+      task: "Prédire la température des freins avec peu de données : un seul capteur de température, lu toutes les 30 secondes, et aucune mesure du couple de freinage. L'énergie absorbée par les freins doit donc être reconstruite à partir du mouvement de l'avion.",
       actions: [
-        "Conception d'un modèle thermique à paramètres localisés (14 nœuds) en Python, calibré par Nelder-Mead multi-départ en espace logarithmique, mis au point sur vols d'essai puis appliqué aux vols commerciaux.",
-        "Reconstruction cinématique de l'énergie de freinage sans capteur de couple : bilan de forces sous-échantillonné au roulement d'atterrissage (inverseurs compris), énergie cinétique par phase de décélération au roulage ; sur les vols d'essai, correction de biais glissante du capteur de couple qui dérive.",
-        "Industrialisation en un outil réutilisable : détection robuste du toucher, enveloppe de sensibilité, calibration transférable d'un jour de vol à l'autre."
+        "<b>Modèle thermique.</b> Réseau à paramètres localisés de 14 nœuds en Python, calibré par Nelder-Mead multi-départ en espace logarithmique, mis au point sur vols d'essai puis appliqué aux vols commerciaux.",
+        "<b>Énergie de freinage sans capteur de couple.</b> Bilan des forces intégré par petits pas de temps pendant le roulement à l'atterrissage (inverseurs de poussée compris), puis énergie cinétique perdue à chaque décélération au roulage. Sur les vols d'essai, la dérive du capteur de couple est corrigée en continu.",
+        "<b>Outil réutilisable.</b> Détection robuste du toucher des roues, enveloppe de sensibilité et calibration transférable d'une journée de vols à l'autre."
       ],
       results: [
-        "Erreur moyenne de 9,3 % et 11,4 % sur deux vols d'essai non utilisés pour la calibration (1,4 % sur le vol de calibration), puis de 14 à 20 % sur des journées de vols commerciaux sans mesure de couple.",
-        "Pipeline complet livré : segmentation automatique des vols, calibration, prédiction sur la journée, en ligne de commande et application Streamlit.",
-        "Présentation dédiée de deux heures des travaux devant un expert en surveillance de l'état des moteurs (41 ans chez Rolls-Royce) et le directeur technique du centre IVHM de Cranfield, en complément de la soutenance."
+        "<b>Précision.</b> Erreur moyenne de 9,3 % et 11,4 % sur deux vols d'essai non utilisés pour la calibration (1,4 % sur le vol de calibration), puis de 14 à 20 % sur des journées de vols commerciaux sans mesure de couple.",
+        "<b>Pipeline livré.</b> Segmentation automatique des vols, calibration et prédiction sur toute la journée, en ligne de commande et dans une application Streamlit.",
+        "<b>Présentation aux experts.</b> Deux heures de présentation devant un expert en surveillance de l'état des moteurs (41 ans chez Rolls-Royce) et le directeur technique du centre IVHM de Cranfield, en plus de la soutenance."
       ]
     },
     en: {
       title: "In-service A320 brake temperature",
       excerpt: "A 14-node thermal model calibrated on a flight test, then applied to full days of in-service A320 commercial flights.",
       meta: "Research thesis, Airbus, Safran & Cranfield · May to Aug. 2026",
-      situation: "Airbus wants to estimate A320 carbon brake temperature throughout a full day of operations, from data recorded on in-service commercial flights alone. Research thesis conducted at Cranfield University with Airbus and Safran.",
-      task: "Build a complete prediction model on in-service A320 commercial flight data: a temperature sensor sampled every 30 seconds, and no brake torque measurement, so the braking energy must be reconstructed from kinematics.",
+      situation: "Airbus wants to know the temperature of the A320 carbon brakes throughout a full day of operations, using only the data recorded during commercial flights. Research thesis conducted at Cranfield University with Airbus and Safran.",
+      task: "Predict brake temperature from sparse data: a single temperature sensor read every 30 seconds and no brake torque measurement, so the energy absorbed by the brakes has to be rebuilt from the aircraft's motion.",
       actions: [
-        "Designed a lumped-parameter thermal model (14 nodes) in Python, calibrated with multi-start Nelder-Mead in log-space, developed on flight tests then applied to commercial flights.",
-        "Kinematic reconstruction of braking energy without a torque sensor: sub-stepped force balance during the landing roll (thrust reversers included), kinetic energy per deceleration phase while taxiing; on flight tests, rolling bias correction of the drifting torque sensor.",
-        "Industrialised into a reusable tool: robust touchdown detection, sensitivity envelope, calibration transferable from one flight day to another."
+        "<b>Thermal model.</b> A 14-node lumped-parameter network in Python, calibrated with multi-start Nelder-Mead in log-space, developed on flight tests then applied to commercial flights.",
+        "<b>Braking energy without a torque sensor.</b> Force balance integrated in small time steps during the landing roll (thrust reversers included), then kinetic energy lost at each deceleration while taxiing. On flight tests, the torque sensor drift is corrected continuously.",
+        "<b>Reusable tool.</b> Robust touchdown detection, sensitivity envelope and a calibration that transfers from one flight day to another."
       ],
       results: [
-        "Mean absolute percentage error of 9.3% and 11.4% on two held-out flight tests (1.4% on the calibration flight), then 14 to 20% on full days of commercial flights with no torque measurement.",
-        "Complete pipeline delivered: automatic flight segmentation, calibration, full-day prediction, as a command line and a Streamlit app.",
-        "Dedicated two-hour presentation of the work to an engine health monitoring expert (41 years at Rolls-Royce) and the Technical Director of Cranfield's IVHM Centre, in addition to the thesis defence."
+        "<b>Accuracy.</b> Mean absolute percentage error of 9.3% and 11.4% on two held-out flight tests (1.4% on the calibration flight), then 14 to 20% on full days of commercial flights with no torque measurement.",
+        "<b>Delivered pipeline.</b> Automatic flight segmentation, calibration and full-day prediction, as a command-line tool and a Streamlit app.",
+        "<b>Expert review.</b> A two-hour presentation to an engine health monitoring expert (41 years at Rolls-Royce) and the Technical Director of Cranfield's IVHM Centre, on top of the thesis defence."
       ]
     }
   },
@@ -65,34 +65,34 @@ window.PROJECTS = [
       title: "PINN pour la thermique d'une pile de freins",
       excerpt: "Du problème direct au problème inverse, avec une vérité terrain numérique entièrement maîtrisée.",
       meta: "Projet personnel de recherche · été 2026",
-      situation: "Projet personnel mené en marge du mémoire : que peut réellement apporter un PINN (réseau de neurones informé par la physique) à la thermique d'une pile de freins d'A320, et où sont ses limites ? Terrain entièrement synthétique, donc publiable.",
+      situation: "Projet personnel mené en marge du mémoire : que peut réellement apporter un PINN (réseau de neurones informé par la physique) à la thermique d'une pile de freins d'A320, et où sont ses limites ? Les données sont entièrement synthétiques, donc publiables.",
       task: "Construire la réponse de bout en bout, du problème direct au problème inverse, en documentant honnêtement chaque échec.",
       actions: [
-        "Génération de la vérité terrain par volumes finis (1D axial, 9 disques), validée par un solveur axisymétrique 2D.",
-        "PINN à ansatz analytique (fonction de Green, méthode des images, série de cosinus) : le réseau n'apprend que ce qui résiste à l'analyse, physique non linéaire et paramètres inconnus.",
-        "Extensions successives : fenêtre longue, non-linéaire, paramétrique, journée complète de rotations, puis problème inverse avec étude d'identifiabilité."
+        "<b>Vérité terrain.</b> Simulation par volumes finis (1D axial, 9 disques), validée par un solveur axisymétrique 2D.",
+        "<b>PINN à ansatz analytique.</b> La fonction de Green, la méthode des images et une série de cosinus portent la partie connue de la solution : le réseau n'apprend que ce qui échappe au calcul, la physique non linéaire et les paramètres inconnus.",
+        "<b>Difficulté croissante.</b> Fenêtre longue, physique non linéaire, version paramétrique, journée complète de rotations, puis problème inverse avec étude d'identifiabilité."
       ],
       results: [
-        "PINN direct à ±2 K ; la version non linéaire capture un abaissement du pic de 49 K invisible au modèle linéaire.",
-        "PINN paramétrique unique borné à ±15 K sur 2 h sur des scénarios non vus, enchaîné en journée complète (limite décollage 150 °C, cycle limite).",
-        "Énergie de freinage identifiée à 2 % près avec 5 minutes de capteur bruité ; répartition convective diagnostiquée non identifiable depuis un capteur central."
+        "<b>Modèle direct.</b> Erreur de ±2 K ; la version non linéaire capte une baisse du pic de 49 K que le modèle linéaire ne voit pas.",
+        "<b>Modèle paramétrique.</b> Un seul réseau reste à ±15 K sur 2 h pour des scénarios jamais vus, et s'enchaîne sur une journée complète (limite de 150 °C au décollage, cycle limite).",
+        "<b>Problème inverse.</b> Énergie de freinage retrouvée à 2 % près avec 5 minutes de mesures bruitées ; la répartition de la convection s'avère impossible à identifier depuis un capteur central."
       ]
     },
     en: {
       title: "PINNs for brake stack thermal modelling",
       excerpt: "From the direct to the inverse problem, using fully controlled numerical ground truth.",
       meta: "Personal research project · summer 2026",
-      situation: "Personal project alongside the thesis: what can a PINN (physics-informed neural network) really bring to the thermal modelling of an A320 brake stack, and where are its limits? Fully synthetic ground truth, hence publishable.",
+      situation: "Personal project alongside the thesis: what can a PINN (physics-informed neural network) really bring to the thermal modelling of an A320 brake stack, and where are its limits? The data are fully synthetic, hence publishable.",
       task: "Build the answer end to end, from the direct to the inverse problem, honestly documenting every failure.",
       actions: [
-        "Generated the ground truth with finite volumes (1D axial, 9 discs), validated by a 2D axisymmetric solver.",
-        "PINN with an analytic ansatz (Green function, method of images, cosine series): the network only learns what resists analysis, nonlinear physics and unknown parameters.",
-        "Successive extensions: long window, nonlinear, parametric, full day of rotations, then the inverse problem with an identifiability study."
+        "<b>Ground truth.</b> Finite-volume simulation (1D axial, 9 discs), validated by a 2D axisymmetric solver.",
+        "<b>PINN with an analytic ansatz.</b> A Green function, the method of images and a cosine series carry the known part of the solution: the network only learns what analysis cannot reach, the nonlinear physics and the unknown parameters.",
+        "<b>Step-by-step extensions.</b> Long window, nonlinear physics, parametric version, full day of rotations, then the inverse problem with an identifiability study."
       ],
       results: [
-        "Direct PINN within ±2 K; the nonlinear version captures a 49 K peak reduction invisible to the linear model.",
-        "A single parametric PINN bounded to ±15 K over 2 h on unseen scenarios, chained into a full day (150 °C takeoff limit, limit cycle).",
-        "Braking energy identified within 2% from 5 minutes of noisy sensor data; convective split diagnosed as unidentifiable from a central sensor."
+        "<b>Direct model.</b> Within ±2 K; the nonlinear version captures a 49 K peak reduction that the linear model misses.",
+        "<b>Parametric model.</b> A single network stays within ±15 K over 2 h on unseen scenarios and chains into a full day (150 °C takeoff limit, limit cycle).",
+        "<b>Inverse problem.</b> Braking energy recovered within 2% from 5 minutes of noisy data; the convective split turns out to be unidentifiable from a central sensor."
       ]
     }
   },
@@ -114,29 +114,29 @@ window.PROJECTS = [
       situation: "Projet phare du MSc à Cranfield, appuyé par Airbus : concevoir un avion aile volante (Blended Wing Body) à propulsion hydrogène pour décarboner le long-courrier, en équipe internationale de 62 étudiants.",
       task: "Responsable de l'intégration moteurs : positionner la propulsion sur l'aile volante et tenir les exigences de certification, en collaboration étroite avec les autres pôles pour concilier les contraintes de chacun.",
       actions: [
-        "Positionnement des turboréacteurs, design de la nacelle et des inverseurs de poussée (SolidWorks, 3DEXPERIENCE).",
-        "Arbitrages entre traînée d'interférence, accès maintenance et bruit en cabine.",
-        "Analyse de conformité aux normes EASA CS-25, notamment au risque d'éclatement de rotor (rotor burst)."
+        "<b>Moteurs.</b> Positionnement des turboréacteurs, appuyé par une étude CFD préliminaire (Star-CCM+), puis conception de la nacelle et des inverseurs de poussée (SolidWorks, 3DEXPERIENCE).",
+        "<b>Compromis.</b> Arbitrages entre traînée d'interférence, accès pour la maintenance et bruit en cabine.",
+        "<b>Certification.</b> Analyse de conformité à la norme EASA CS-25, notamment face au risque d'éclatement de rotor (rotor burst)."
       ],
       results: [
-        "Configuration défendue en soutenance devant un jury d'experts de l'industrie.",
-        "Mémoire de projet consultable ci-dessous."
+        "<b>Soutenance.</b> Configuration défendue devant un jury d'experts de l'industrie.",
+        "<b>Rapport.</b> Mémoire de projet consultable ci-dessous."
       ]
     },
     en: {
       title: "Hydrogen-powered BWB aircraft",
       excerpt: "Engine integration lead in an international team of 62 students.",
       meta: "Cranfield, backed by Airbus · group project (62) · Oct. 2025 to May 2026",
-      situation: "Flagship MSc project at Cranfield, backed by Airbus: design a hydrogen-powered Blended Wing Body aircraft to decarbonize long-haul aviation, in an international team of 62 students.",
+      situation: "Flagship MSc project at Cranfield, backed by Airbus: design a hydrogen-powered Blended Wing Body aircraft to decarbonise long-haul aviation, in an international team of 62 students.",
       task: "Engine integration lead: position the propulsion on the flying wing and meet certification requirements, working closely with the other teams to reconcile everyone's constraints.",
       actions: [
-        "Turbofan positioning, nacelle and thrust reverser design (SolidWorks, 3DEXPERIENCE).",
-        "Trade-offs between interference drag, maintenance access and cabin noise.",
-        "Compliance analysis with EASA CS-25 standards, notably the rotor burst hazard."
+        "<b>Engines.</b> Turbofan positioning, supported by a preliminary CFD study (Star-CCM+), then nacelle and thrust reverser design (SolidWorks, 3DEXPERIENCE).",
+        "<b>Trade-offs.</b> Balancing interference drag, maintenance access and cabin noise.",
+        "<b>Certification.</b> Compliance analysis against EASA CS-25, notably the rotor burst hazard."
       ],
       results: [
-        "Configuration defended before a jury of industry experts.",
-        "Project report available below."
+        "<b>Review.</b> Configuration defended before a jury of industry experts.",
+        "<b>Report.</b> Project report available below."
       ]
     }
   },
@@ -153,7 +153,7 @@ window.PROJECTS = [
       { src: "images/projects/saab-changepoint.webp", fr: "Détection de rupture RBF vs estimation par pic d'amplitude", en: "RBF change-point detection vs amplitude-peak estimate" }
     ],
     fr: {
-      title: "Détection du toucher d’un SAAB par analyse des données de vol",
+      title: "Détection du toucher d'un Saab 340 par analyse des données de vol",
       excerpt: "Analyse spectrale et détection de rupture appliquées à des données FDR réelles.",
       meta: "Cranfield University (IVHM) · travaux pratiques · 2025 à 2026",
       situation: "Données d'essai en vol du Saab 340 de Cranfield (8 minutes autour de l'atterrissage, ≈49 Hz) : deux accéléromètres indépendants, une centrale montée en galley et le capteur du centre de gravité de l'avion, qui ne racontent pas la même histoire, et un toucher invisible à l'œil nu dans l'accélération brute.",
@@ -169,14 +169,14 @@ window.PROJECTS = [
       ]
     },
     en: {
-      title: "SAAB touchdown detection from flight data",
+      title: "Saab 340 touchdown detection from flight data",
       excerpt: "Spectral analysis and change-point detection applied to real FDR data.",
       meta: "Cranfield University (IVHM) · coursework · 2025 to 2026",
       situation: "Flight-test data from Cranfield's Saab 340 (8 minutes around landing, ≈49 Hz): two independent accelerometers, a galley-mounted IMU and the aircraft's centre-of-gravity sensor, telling different stories, and a touchdown invisible to the naked eye in the raw acceleration.",
       task: "Assess the relative reliability of both sensors with spectral methods, then precisely timestamp the touchdown by fusing flight data recorder (FDR) channels.",
       actions: [
-        "Spectral characterization (Welch's method, Δf ≈ 0.38 Hz resolution): power spectral densities (PSD), inter-sensor coherence, spectrograms and band-limited RMS (root mean square) vibration levels, revealing local amplification at the galley sensor (up to 14 times the reference sensor's power at high frequencies).",
-        "RBF (radial basis function) kernel change-point detection (ruptures library) on four standardized channels: radio altitude, its derivative, normal and longitudinal accelerations, within a ±60 s window.",
+        "Spectral characterisation (Welch's method, Δf ≈ 0.38 Hz resolution): power spectral densities (PSD), inter-sensor coherence, spectrograms and band-limited RMS (root mean square) vibration levels, revealing local amplification at the galley sensor (up to 14 times the reference sensor's power at high frequencies).",
+        "RBF (radial basis function) kernel change-point detection (ruptures library) on four standardised channels: radio altitude, its derivative, normal and longitudinal accelerations, within a ±60 s window.",
         "Sensitivity analysis (channel subsets, kernel parameter sweep) and reconciliation of the two estimates."
       ],
       results: [
@@ -212,33 +212,33 @@ window.PROJECTS = [
       situation: "Le CHU de Lille et le SIB, éditeur du dossier patient Sillage présent dans 80 % des hôpitaux français, veulent aider les équipes soignantes à anticiper les flux de patients. Projet de 18 mois en équipe de 12 étudiants.",
       task: "Piloter le pôle « prédiction » et transformer des données cliniques brutes en prévisions utiles aux soignants.",
       actions: [
-        "Mise en place d'un LLM local (OpenHermes 2.5, Mistral 7B via llama.cpp) structurant automatiquement comptes rendus et notes cliniques en fiches exploitables.",
-        "Entraînement d'un classifieur XGBoost (avec réduction PCA) prédisant la durée de séjour en 7 catégories, sur 300 000 patients de la base MIMIC-IV, benchmarké face à un réseau récurrent (TensorFlow).",
-        "Coordination du pôle et rédaction scientifique."
+        "<b>LLM local.</b> OpenHermes 2.5 (Mistral 7B) via llama.cpp, qui transforme automatiquement comptes rendus et notes cliniques en fiches structurées.",
+        "<b>Prédiction de la durée de séjour.</b> Classifieur XGBoost (avec réduction par ACP) en 7 catégories, entraîné sur 300 000 patients de la base MIMIC-IV et comparé à un réseau récurrent (TensorFlow).",
+        "<b>Coordination.</b> Pilotage du pôle prédiction et rédaction scientifique."
       ],
       results: [
-        "Précision globale de 73 % sur la classification de la durée de séjour en 7 catégories (XGBoost, évalué sur 26 950 séjours).",
-        "Outil livré à l'hôpital pour mise en production, après 10 itérations avec le personnel médical et plus de 1 800 heures de travail cumulées.",
-        "Article du projet publié en accès ouvert sur HAL.",
-        "Code confidentiel à la demande des partenaires hospitaliers ; rapports utilisateur et technique consultables ci-dessous."
+        "<b>Précision.</b> 73 % de bonnes prédictions de la durée de séjour en 7 catégories (XGBoost, évalué sur 26 950 séjours).",
+        "<b>Livraison.</b> Outil remis à l'hôpital pour mise en production, après 10 itérations avec le personnel médical et plus de 1 800 heures de travail cumulées.",
+        "<b>Publication.</b> Article du projet publié en accès ouvert sur HAL.",
+        "<b>Confidentialité.</b> Code non public à la demande des partenaires hospitaliers ; rapports utilisateur et technique consultables ci-dessous."
       ]
     },
     en: {
       title: "Making medical data talk with AI",
       excerpt: "Local pipeline for clinical data structuring and hospital length-of-stay prediction.",
       meta: "CHU de Lille & Sillage · group project (12) · Sept. 2023 to Feb. 2025",
-      situation: "CHU de Lille and SIB, editor of the Sillage patient-record software used in 80% of French hospitals, want to help medical teams anticipate patient flows. An 18-month project in a team of 12 students.",
+      situation: "CHU de Lille and SIB, developer of the Sillage patient-record software used in 80% of French hospitals, want to help medical teams anticipate patient flows. An 18-month project in a team of 12 students.",
       task: "Lead the prediction team and turn raw clinical data into forecasts useful to caregivers.",
       actions: [
-        "Deployed a local LLM (OpenHermes 2.5, Mistral 7B via llama.cpp) automatically structuring clinical reports and notes into usable records.",
-        "Trained an XGBoost classifier (with PCA reduction) predicting length of stay in 7 categories, on 300,000 patients from the MIMIC-IV database, benchmarked against a recurrent network (TensorFlow).",
-        "Coordinated the team and contributed to the scientific writing."
+        "<b>Local LLM.</b> OpenHermes 2.5 (Mistral 7B) via llama.cpp, automatically turning clinical reports and notes into structured records.",
+        "<b>Length-of-stay prediction.</b> XGBoost classifier (with PCA reduction) over 7 categories, trained on 300,000 patients from the MIMIC-IV database and benchmarked against a recurrent network (TensorFlow).",
+        "<b>Coordination.</b> Led the prediction team and contributed to the scientific writing."
       ],
       results: [
-        "Overall accuracy of 73% on 7-category length-of-stay classification (XGBoost, evaluated on 26,950 stays).",
-        "Tool delivered to the hospital for production use, after 10 iterations with medical staff and over 1,800 hours of cumulative work.",
-        "Project paper published in open access on HAL.",
-        "Code kept confidential at the hospital partners' request; user and technical reports available below."
+        "<b>Accuracy.</b> 73% on 7-category length-of-stay classification (XGBoost, evaluated on 26,950 stays).",
+        "<b>Delivery.</b> Tool handed over to the hospital for production use, after 10 iterations with medical staff and over 1,800 hours of cumulative work.",
+        "<b>Publication.</b> Project paper published in open access on HAL.",
+        "<b>Confidentiality.</b> Code kept private at the hospital partners' request; user and technical reports available below."
       ]
     }
   },
@@ -297,24 +297,24 @@ window.PROJECTS = [
     tech: ["Python", "Q-Learning", "Optuna", "Streamlit"],
     links: [{ href: "https://github.com/ugo-roccamatisi/vrp-metaheuristics", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-ICO.pdf", label_fr: "Rapport", label_en: "Report" }],
     gallery: [
-      { src: "images/projects/vrp-routes.webp", fr: "Tournées optimisées par recherche tabou : une couleur par véhicule", en: "Routes optimized by tabu search: one colour per vehicle" },
+      { src: "images/projects/vrp-routes.webp", fr: "Tournées optimisées par recherche tabou : une couleur par véhicule", en: "Routes optimised by tabu search: one colour per vehicle" },
       { src: "images/projects/vrp-benchmark.webp", fr: "Convergence du système multi-agents (instance à 40 clients)", en: "Multi-agent system convergence (40-client instance)" },
       { src: "images/projects/vrp-qlearning.webp", fr: "Entraînement du Q-Learning dans l'application du projet (code non publié)", en: "Q-Learning training in the project application (code not published)" }
     ],
     fr: {
-      title: "Tournées de véhicules : méta-heuristiques & Q-Learning",
+      title: "Tournées de véhicules : métaheuristiques et Q-Learning",
       excerpt: "Recuit simulé puis Q-Learning : la meilleure performance sur le VRP à 100 clients.",
       meta: "Centrale Lille · projet de groupe (6) · févr. à avr. 2025",
-      situation: "Électif Intelligence Collaborative à Centrale Lille : le problème de tournées de véhicules (VRP), NP-difficile, en équipe de 6.",
-      task: "Comparer équitablement méta-heuristiques, système multi-agents et apprentissage par renforcement.",
+      situation: "Électif « Intelligence collaborative » à Centrale Lille : résoudre le problème de tournées de véhicules (VRP), NP-difficile, en équipe de 6.",
+      task: "Comparer équitablement métaheuristiques, système multi-agents et apprentissage par renforcement.",
       actions: [
-        "Construction d'un benchmark commun et reproductible, hyper-paramètres réglés avec Optuna.",
-        "Développement d'un système multi-agents à boucle Top-N.",
-        "Enchaînement recuit simulé puis Q-Learning tabulaire avec opérateurs 2-opt, et démonstrateur Streamlit."
+        "<b>Banc d'essai commun.</b> Benchmark reproductible, hyperparamètres réglés avec Optuna.",
+        "<b>Système multi-agents.</b> Agents qui coopèrent dans une boucle Top-N.",
+        "<b>Approche hybride.</b> Recuit simulé puis Q-Learning tabulaire avec opérateurs 2-opt, et démonstrateur Streamlit."
       ],
       results: [
-        "Système multi-agents Top-N réduisant le coût du pool initial de 7 à 26 % selon les combinaisons d'agents.",
-        "Stratégie gagnante : recuit simulé puis Q-Learning tabulaire (2-opt), 13,8 % de mieux que la meilleure méta-heuristique seule sur l'instance à 100 clients (code du Q-Learning non publié, détaillé dans le rapport)."
+        "<b>Multi-agents.</b> Coût du pool initial réduit de 7 à 26 % selon les combinaisons d'agents.",
+        "<b>Stratégie gagnante.</b> Recuit simulé puis Q-Learning tabulaire (2-opt) : 13,8 % de mieux que la meilleure métaheuristique seule sur l'instance à 100 clients (code du Q-Learning non publié, détaillé dans le rapport)."
       ]
     },
     en: {
@@ -324,13 +324,13 @@ window.PROJECTS = [
       situation: "Collaborative Intelligence elective at Centrale Lille: the NP-hard vehicle routing problem (VRP), in a team of 6.",
       task: "Fairly compare metaheuristics, a multi-agent system and reinforcement learning.",
       actions: [
-        "Built a shared, reproducible benchmark with Optuna-tuned hyper-parameters.",
-        "Developed a Top-N loop multi-agent system.",
-        "Chained simulated annealing then tabular Q-Learning with 2-opt operators, plus a Streamlit demo."
+        "<b>Shared benchmark.</b> Reproducible setup with Optuna-tuned hyperparameters.",
+        "<b>Multi-agent system.</b> Cooperating agents in a Top-N loop.",
+        "<b>Hybrid approach.</b> Simulated annealing then tabular Q-Learning with 2-opt operators, plus a Streamlit demo."
       ],
       results: [
-        "Top-N multi-agent system reducing the initial pool cost by 7 to 26% depending on agent combinations.",
-        "Winning strategy: simulated annealing then tabular Q-Learning (2-opt), 13.8% better than the best standalone metaheuristic on the 100-client instance (Q-Learning code not published, detailed in the report)."
+        "<b>Multi-agent.</b> Initial pool cost reduced by 7 to 26% depending on agent combinations.",
+        "<b>Winning strategy.</b> Simulated annealing then tabular Q-Learning (2-opt): 13.8% better than the best standalone metaheuristic on the 100-client instance (Q-Learning code not published, detailed in the report)."
       ]
     }
   },
@@ -351,13 +351,13 @@ window.PROJECTS = [
       situation: "Projet personnel : 20 ans de consommation électrique horaire du réseau PJM Interconnection (Est des États-Unis, 25 000 à 60 000 MW), aux saisonnalités journalière, hebdomadaire et annuelle imbriquées.",
       task: "Construire une prévision robuste à ces saisonnalités multiples et aux effets calendaires, et l'évaluer rigoureusement.",
       actions: [
-        "Analyse exploratoire complète et décomposition de la série en tendance, saisonnalités et résidus.",
-        "Entraînement d'un modèle Prophet et évaluation sur une année de test (RMSE, MAE, MAPE).",
-        "Comparaison contrôlée avec et sans jours fériés américains."
+        "<b>Exploration.</b> Analyse exploratoire et décomposition de la série en tendance, saisonnalités et résidus.",
+        "<b>Modèle.</b> Entraînement d'un modèle Prophet, évalué sur une année complète de test (RMSE, MAE, MAPE).",
+        "<b>Jours fériés.</b> Comparaison contrôlée avec et sans les jours fériés américains."
       ],
       results: [
-        "MAPE (erreur moyenne absolue en pourcentage) de 9,7 % sur l'année de test (RMSE ≈ 4 100 MW pour une consommation moyenne de 31 000 MW), sous le seuil des 10 % jugé excellent en prévision énergétique.",
-        "Effet des jours fériés mesuré et documenté honnêtement : gain marginal, avec pistes d'amélioration identifiées (météo en régresseur externe, gradient boosting)."
+        "<b>Précision.</b> MAPE (erreur moyenne absolue en pourcentage) de 9,7 % sur l'année de test, sous la barre des 10 %, soit une RMSE d'environ 4 100 MW pour une consommation moyenne de 31 000 MW.",
+        "<b>Jours fériés.</b> Gain marginal, mesuré et documenté, avec des pistes d'amélioration (météo comme variable explicative, gradient boosting)."
       ]
     },
     en: {
@@ -367,13 +367,13 @@ window.PROJECTS = [
       situation: "Personal project: 20 years of hourly electricity consumption from the PJM Interconnection grid (eastern US, 25,000 to 60,000 MW), with nested daily, weekly and annual seasonalities.",
       task: "Build a forecast robust to these multiple seasonalities and calendar effects, and evaluate it rigorously.",
       actions: [
-        "Full exploratory analysis and decomposition into trend, seasonalities and residuals.",
-        "Trained a Prophet model and evaluated it on a one-year test set (RMSE, MAE, MAPE).",
-        "Controlled comparison with and without US holidays."
+        "<b>Exploration.</b> Exploratory analysis and decomposition into trend, seasonalities and residuals.",
+        "<b>Model.</b> A Prophet model trained and evaluated on a full test year (RMSE, MAE, MAPE).",
+        "<b>Holidays.</b> Controlled comparison with and without US public holidays."
       ],
       results: [
-        "MAPE (mean absolute percentage error) of 9.7% on the test year (RMSE ≈ 4,100 MW for an average consumption of 31,000 MW), below the 10% threshold considered excellent in energy forecasting.",
-        "Holiday effect measured and honestly documented: marginal gain, with identified improvements (weather as external regressor, gradient boosting)."
+        "<b>Accuracy.</b> MAPE (mean absolute percentage error) of 9.7% on the test year, below the 10% mark, i.e. an RMSE of about 4,100 MW for an average consumption of 31,000 MW.",
+        "<b>Holidays.</b> Marginal gain, measured and documented, with ideas for improvement (weather as an external regressor, gradient boosting)."
       ]
     }
   },
@@ -388,7 +388,7 @@ window.PROJECTS = [
       { src: "images/projects/tpgpt-loss.webp", fr: "Entraînement du mini-GPT de référence sur Tiny Shakespeare", en: "Training the reference mini-GPT on Tiny Shakespeare" }
     ],
     fr: {
-      title: "Transformers : un mini-GPT from scratch",
+      title: "Transformers : un mini-GPT codé de A à Z",
       excerpt: "Attention causale, GPT au niveau caractère, ablations et fine-tuning de GPT-2.",
       meta: "Centrale Lille · travaux pratiques",
       situation: "Travail pratique du cours de deep learning : comprendre un Transformer en le construisant pièce par pièce, puis comparer un modèle entraîné from scratch à un modèle pré-entraîné adapté.",
@@ -400,7 +400,7 @@ window.PROJECTS = [
       ],
       results: [
         "Attention naïve et vectorisée identiques à 10⁻⁷ près ; les tokens futurs n'ont aucun effet sur les logits passés.",
-        "Loss de validation de 2,31 pour le modèle de référence après 300 itérations, 2,21 avec un contexte de 16.",
+        "Perte de validation de 2,31 pour le modèle de référence après 300 itérations, 2,21 avec un contexte de 16.",
         "En 300 itérations, ce qui accélère l'apprentissage (learning rate, contexte court, pas de dropout) compte bien plus que la capacité du modèle.",
         "Chaîne de fine-tuning de GPT-2 validée de bout en bout."
       ]
@@ -607,7 +607,7 @@ window.PROJECTS = [
       task: "Implement the algorithms, analyse how their settings affect the results and deliver two executed, commented notebooks.",
       actions: [
         "EM algorithm for a 2D Gaussian mixture: multiple initialisations, log-likelihood monitoring and selection of the number of components with BIC.",
-        "Histograms and 1D kernel density estimation: bandwidth effect and comparison of six kernels (Gaussian, Epanechnikov, linear, cosine…).",
+        "Histograms and 1D kernel density estimation: bandwidth effect and comparison of six kernels (Gaussian, Epanechnikov, triangular, cosine…).",
         "2D kernel density estimation, then a 64-dimensional estimator used as a generative model to produce new handwritten digit images."
       ],
       results: [
@@ -637,7 +637,7 @@ window.PROJECTS = [
       situation: "Quatre travaux pratiques de statistique computationnelle et bayésienne : simuler des lois, estimer par Monte Carlo, puis approcher des lois a posteriori qui n'ont pas de forme explicite.",
       task: "Implémenter chaque méthode en NumPy, vérifier les résultats par rapport à la théorie et interpréter les diagnostics de convergence.",
       actions: [
-        "Génération de variables aléatoires : transformée inverse, Box-Müller, acceptation-rejet et son effondrement en grande dimension, estimation de π et échantillonnage d'importance.",
+        "Génération de variables aléatoires : transformée inverse, Box-Muller, acceptation-rejet et son effondrement en grande dimension, estimation de π et échantillonnage d'importance.",
         "Régression logistique bayésienne par Metropolis-Hastings, puis Bayesian LASSO par échantillonnage de Gibbs (Park et Casella), avec intervalles crédibles et loi prédictive.",
         "Modèle LDA et inférence variationnelle sur les 11 314 documents du corpus 20 Newsgroups, avec huit thèmes."
       ],

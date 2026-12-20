@@ -4,36 +4,36 @@ const T = {
     'nav.about': 'À propos', 'nav.resume': 'Parcours', 'nav.proj': 'Projets',
     'hero.eyebrow': 'Aéronautique et intelligence artificielle',
     'hero.tagline': "Ingénieur aéronautique spécialisé en modèles physiques, data science et IA.",
-    'hero.proof': 'École Centrale de Lille et Cranfield University, en stage data et maintenance prédictive chez Air France',
+    'hero.proof': 'Centrale Lille et Cranfield University · En stage data et maintenance prédictive chez Air France Industries',
     'hero.cta': 'Voir mes projets', 'hero.github': 'Voir mon GitHub',
-    'tp.h': "Travaux pratiques", 'tp.intro': "Centrale Lille et Cranfield University, cours suivis et travaux personnels : deep learning, machine learning, signal, optimisation et statistiques",
+    'tp.h': "Travaux pratiques", 'tp.intro': "Centrale Lille et Cranfield University, en cours ou en autonomie : deep learning, machine learning, signal, optimisation et statistiques",
     'tile.bwb': 'Avion BWB à hydrogène', 'tile.chu': 'IA hospitalière', 'tile.vrp': 'Tournées de véhicules', 'tile.pinn': 'PINN thermique',
     'about.h': 'À propos',
     'about.p1': "Diplômé du <b>MSc in Aerospace Vehicle Design de Cranfield University</b> et élève-ingénieur à <b>Centrale Lille</b>, je travaille à l'interface entre aéronautique, physique et intelligence artificielle.",
-    'about.p2': "Mon fil conducteur : transformer des phénomènes complexes en modèles utiles. Je l'ai appliqué aux freins de l'A320 avec <b>Airbus</b> et <b>Safran</b>, et aux flux hospitaliers avec le <b>CHU de Lille</b>, jusqu'à un article publié sur HAL.", 'about.p3': "Depuis octobre 2026, je suis en stage de data analyse et maintenance prédictive chez <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, décision et apprentissage, optimisation combinatoire, programmation orientée objet', 'g3.m': "Maintenance prédictive et IVHM, systèmes de l'avion, fiabilité, sûreté et certification, conception d'aéronefs, stabilité et contrôle, structures composites", 'g.leg1': 'Formation', 'g.leg2': 'Expérience',
+    'about.p2': "Mon fil conducteur : transformer des phénomènes complexes en modèles utiles. Je l'ai fait pour les freins de l'A320 avec <b>Airbus</b> et <b>Safran</b>, et pour les flux de patients avec le <b>CHU de Lille</b>, un projet qui a donné lieu à un article publié sur HAL.", 'about.p3': "Depuis octobre 2026, je suis en stage d'analyse de données et de maintenance prédictive chez <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, décision et apprentissage, optimisation combinatoire, programmation orientée objet', 'g3.m': "Maintenance prédictive et IVHM, systèmes de l'avion, fiabilité, sûreté et certification, conception d'aéronefs, stabilité et contrôle, structures composites", 'g.leg1': 'Formation', 'g.leg2': 'Expérience',
     'resume.h': 'Parcours', 'sg1': 'Data Science & IA', 'sg3': 'Ingénierie & simulation', 'skills.h': 'Compétences', 'skills.modeling_h': 'Modélisation & développement', 'g2.degree': "Diplôme d'ingénieur", 'g3.degree': 'MSc, double diplôme', 'g4.date': 'Oct. 2026 – Mars 2027', 'g4.role': 'Stage en maintenance prédictive',
     'edu3.t': 'Classe préparatoire PCSI / PC*',
     'proj.h': 'Projets',
     'proj.intro': "Des études de cas concrètes, de la modélisation physique à l'IA appliquée.", 'proj.other': 'Autres projets', 'proj.other_intro': 'Conception aéronautique, optimisation et prévision',
-    'proj.more': 'Voir l’étude de cas', 'modal.tech': 'Technologies', 'modal.gallery': 'Visuels du projet', 'modal.resources': 'Ressources', 'case.results': 'Résultats', 'case.problem': 'Situation', 'case.role': 'Tâche', 'case.approach': 'Actions', 'case.prev': 'Projet précédent', 'case.next': 'Projet suivant', 'case.back': 'Retour aux projets', 'contact.p': "Une question sur mes projets, une proposition ou une collaboration\u00a0? Écrivez-moi, je réponds volontiers.",
+    'proj.more': 'Voir l’étude de cas', 'modal.tech': 'Technologies', 'modal.gallery': 'Visuels du projet', 'modal.resources': 'Ressources', 'case.results': 'Résultats', 'case.problem': 'Contexte', 'case.role': 'Objectif', 'case.approach': "Ce que j'ai fait", 'case.prev': 'Projet précédent', 'case.next': 'Projet suivant', 'case.back': 'Retour aux projets', 'contact.p': "Une question sur mes projets, une proposition ou une collaboration\u00a0? Écrivez-moi, je réponds volontiers.",
     'footer': '© 2026 Ugo Roccamatisi'
   },
   en: {
-    'nav.about': 'About', 'nav.resume': 'Resume', 'nav.proj': 'Projects',
+    'nav.about': 'About', 'nav.resume': 'Background', 'nav.proj': 'Projects',
     'hero.eyebrow': 'Aeronautics and artificial intelligence',
     'hero.tagline': "Aeronautical engineer specialising in physical models, data science and AI.",
-    'hero.proof': 'Centrale Lille and Cranfield University, data and predictive maintenance intern at Air France',
+    'hero.proof': 'Centrale Lille and Cranfield University · Data and predictive maintenance intern at Air France Industries',
     'hero.cta': 'View my projects', 'hero.github': 'View my GitHub',
-    'tp.h': "Coursework labs", 'tp.intro': "Centrale Lille and Cranfield University, taken courses and self-study: deep learning, machine learning, signal processing, optimisation and statistics",
+    'tp.h': "Coursework labs", 'tp.intro': "Centrale Lille and Cranfield University, taught courses and self-study: deep learning, machine learning, signal processing, optimisation and statistics",
     'tile.bwb': 'Hydrogen BWB aircraft', 'tile.chu': 'Hospital AI', 'tile.vrp': 'Vehicle routing', 'tile.pinn': 'Thermal PINN',
     'about.h': 'About',
     'about.p1': "A graduate of the <b>MSc in Aerospace Vehicle Design at Cranfield University</b> and an engineering student at <b>Centrale Lille</b>, I work at the intersection of aeronautics, physics and artificial intelligence.",
-    'about.p2': "My common thread is turning complex phenomena into useful models. I have applied it to A320 brakes with <b>Airbus</b> and <b>Safran</b>, and to hospital flows with <b>CHU de Lille</b>, leading to a paper published on HAL.", 'about.p3': "Since October 2026, I have been a data analysis and predictive maintenance intern at <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, decision & learning, combinatorial optimization, object-oriented programming', 'g3.m': 'Predictive maintenance & IVHM, aircraft systems, reliability, safety & certification, aircraft design, stability & control, composite structures', 'g.leg1': 'Education', 'g.leg2': 'Experience',
-    'resume.h': 'Resume', 'sg1': 'Data Science & AI', 'sg3': 'Engineering & simulation', 'skills.h': 'Skills', 'skills.modeling_h': 'Modelling & development', 'g2.degree': 'Engineering degree', 'g3.degree': 'MSc, double degree', 'g4.date': 'Oct. 2026 – Mar. 2027', 'g4.role': 'Predictive maintenance internship',
+    'about.p2': "My common thread is turning complex phenomena into useful models. I have done this for A320 brakes with <b>Airbus</b> and <b>Safran</b>, and for hospital patient flows with <b>CHU de Lille</b>, a project that led to a paper published on HAL.", 'about.p3': "Since October 2026, I have been a data analysis and predictive maintenance intern at <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, decision & learning, combinatorial optimization, object-oriented programming', 'g3.m': 'Predictive maintenance & IVHM, aircraft systems, reliability, safety & certification, aircraft design, stability & control, composite structures', 'g.leg1': 'Education', 'g.leg2': 'Experience',
+    'resume.h': 'Background', 'sg1': 'Data Science & AI', 'sg3': 'Engineering & simulation', 'skills.h': 'Skills', 'skills.modeling_h': 'Modelling & development', 'g2.degree': 'Engineering degree', 'g3.degree': 'MSc, double degree', 'g4.date': 'Oct. 2026 – Mar. 2027', 'g4.role': 'Predictive maintenance internship',
     'edu3.t': 'Preparatory classes PCSI / PC*',
     'proj.h': 'Projects',
     'proj.intro': 'Concrete case studies, from physical modelling to applied AI.', 'proj.other': 'Other projects', 'proj.other_intro': 'Aircraft design, optimisation and forecasting',
-    'proj.more': 'View case study', 'modal.tech': 'Technologies', 'modal.gallery': 'Project visuals', 'modal.resources': 'Resources', 'case.results': 'Results', 'case.problem': 'Situation', 'case.role': 'Task', 'case.approach': 'Actions', 'case.prev': 'Previous project', 'case.next': 'Next project', 'case.back': 'Back to projects', 'contact.p': "A question about my projects, a proposal or a collaboration? Write to me, I'll be glad to answer.",
+    'proj.more': 'View case study', 'modal.tech': 'Technologies', 'modal.gallery': 'Project visuals', 'modal.resources': 'Resources', 'case.results': 'Results', 'case.problem': 'Context', 'case.role': 'Goal', 'case.approach': 'What I did', 'case.prev': 'Previous project', 'case.next': 'Next project', 'case.back': 'Back to projects', 'contact.p': "A question about my projects, a proposal or a collaboration? Write to me, I'll be glad to answer.",
     'footer': '© 2026 Ugo Roccamatisi'
   }
 };
@@ -103,7 +103,7 @@ const PROJECT_META = {
     en: { category: 'Aircraft design', role: 'Engine integration lead', contribution: 'Propulsion integration, nacelle design and CS-25 compliance', value: '62', outcome: 'students in an international team' }
   },
   vrp: {
-    fr: { category: 'Optimisation · Reinforcement Learning', role: 'Projet en équipe de 6', contribution: 'Benchmark reproductible et Q-Learning avec 2-opt', value: '−13,8 %', outcome: 'sur le coût face à la meilleure référence' },
+    fr: { category: 'Optimisation · Apprentissage par renforcement', role: 'Projet en équipe de 6', contribution: 'Benchmark reproductible et Q-Learning avec 2-opt', value: '−13,8 %', outcome: 'sur le coût face à la meilleure référence' },
     en: { category: 'Optimisation · Reinforcement Learning', role: 'Six-person team project', contribution: 'Reproducible benchmark and Q-Learning with 2-opt', value: '−13.8%', outcome: 'cost versus the strongest reference method' }
   },
   prophet: {
