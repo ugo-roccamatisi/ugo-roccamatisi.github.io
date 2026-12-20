@@ -6,11 +6,11 @@ const T = {
     'hero.tagline': "Ingénieur aéronautique spécialisé en modèles physiques, data science et IA.",
     'hero.proof': 'École Centrale de Lille et Cranfield University, en stage data et maintenance prédictive chez Air France',
     'hero.cta': 'Voir mes projets', 'hero.github': 'Voir mon GitHub',
-    'tp.h': "Travaux pratiques", 'tp.intro': "Centrale Lille et Cranfield University : deep learning, machine learning, signal, optimisation et statistiques",
+    'tp.h': "Travaux pratiques", 'tp.intro': "Centrale Lille et Cranfield University, cours suivis et travaux personnels : deep learning, machine learning, signal, optimisation et statistiques",
     'tile.bwb': 'Avion BWB à hydrogène', 'tile.chu': 'IA hospitalière', 'tile.vrp': 'Tournées de véhicules', 'tile.pinn': 'PINN thermique',
     'about.h': 'À propos',
     'about.p1': "Diplômé du <b>MSc in Aerospace Vehicle Design de Cranfield University</b> et élève-ingénieur à <b>Centrale Lille</b>, je travaille à l'interface entre aéronautique, physique et intelligence artificielle.",
-    'about.p2': "Mon fil conducteur : transformer des phénomènes complexes en modèles utiles. Je l'ai appliqué aux freins de l'A320 avec <b>Airbus</b> et aux flux hospitaliers avec le <b>CHU de Lille</b>, jusqu'à une publication IEEE SMC.", 'about.p3': "Depuis octobre 2026, je suis en stage de data analyse et maintenance prédictive chez <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, décision et apprentissage, optimisation combinatoire, programmation orientée objet', 'g3.m': "Maintenance prédictive et IVHM, systèmes de l'avion, fiabilité, sûreté et certification, conception d'aéronefs, stabilité et contrôle, structures composites", 'g.leg1': 'Formation', 'g.leg2': 'Expérience',
+    'about.p2': "Mon fil conducteur : transformer des phénomènes complexes en modèles utiles. Je l'ai appliqué aux freins de l'A320 avec <b>Airbus</b> et <b>Safran</b>, et aux flux hospitaliers avec le <b>CHU de Lille</b>, jusqu'à un article publié sur HAL.", 'about.p3': "Depuis octobre 2026, je suis en stage de data analyse et maintenance prédictive chez <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, décision et apprentissage, optimisation combinatoire, programmation orientée objet', 'g3.m': "Maintenance prédictive et IVHM, systèmes de l'avion, fiabilité, sûreté et certification, conception d'aéronefs, stabilité et contrôle, structures composites", 'g.leg1': 'Formation', 'g.leg2': 'Expérience',
     'resume.h': 'Parcours', 'sg1': 'Data Science & IA', 'sg3': 'Ingénierie & simulation', 'skills.h': 'Compétences', 'skills.modeling_h': 'Modélisation & développement', 'g2.degree': "Diplôme d'ingénieur", 'g3.degree': 'MSc, double diplôme', 'g4.date': 'Oct. 2026 – Mars 2027', 'g4.role': 'Stage en maintenance prédictive',
     'edu3.t': 'Classe préparatoire PCSI / PC*',
     'proj.h': 'Projets',
@@ -24,11 +24,11 @@ const T = {
     'hero.tagline': "Aeronautical engineer specialising in physical models, data science and AI.",
     'hero.proof': 'Centrale Lille and Cranfield University, data and predictive maintenance intern at Air France',
     'hero.cta': 'View my projects', 'hero.github': 'View my GitHub',
-    'tp.h': "Coursework labs", 'tp.intro': "Centrale Lille and Cranfield University: deep learning, machine learning, signal processing, optimisation and statistics",
+    'tp.h': "Coursework labs", 'tp.intro': "Centrale Lille and Cranfield University, taken courses and self-study: deep learning, machine learning, signal processing, optimisation and statistics",
     'tile.bwb': 'Hydrogen BWB aircraft', 'tile.chu': 'Hospital AI', 'tile.vrp': 'Vehicle routing', 'tile.pinn': 'Thermal PINN',
     'about.h': 'About',
     'about.p1': "A graduate of the <b>MSc in Aerospace Vehicle Design at Cranfield University</b> and an engineering student at <b>Centrale Lille</b>, I work at the intersection of aeronautics, physics and artificial intelligence.",
-    'about.p2': "My common thread is turning complex phenomena into useful models. I have applied it to A320 brakes with <b>Airbus</b> and to hospital flows with <b>CHU de Lille</b>, leading to an IEEE SMC publication.", 'about.p3': "Since October 2026, I have been a data analysis and predictive maintenance intern at <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, decision & learning, combinatorial optimization, object-oriented programming', 'g3.m': 'Predictive maintenance & IVHM, aircraft systems, reliability, safety & certification, aircraft design, stability & control, composite structures', 'g.leg1': 'Education', 'g.leg2': 'Experience',
+    'about.p2': "My common thread is turning complex phenomena into useful models. I have applied it to A320 brakes with <b>Airbus</b> and <b>Safran</b>, and to hospital flows with <b>CHU de Lille</b>, leading to a paper published on HAL.", 'about.p3': "Since October 2026, I have been a data analysis and predictive maintenance intern at <b>Air France Industries KLM E&M</b>.", 'g2.m': 'Machine learning, deep learning, decision & learning, combinatorial optimization, object-oriented programming', 'g3.m': 'Predictive maintenance & IVHM, aircraft systems, reliability, safety & certification, aircraft design, stability & control, composite structures', 'g.leg1': 'Education', 'g.leg2': 'Experience',
     'resume.h': 'Resume', 'sg1': 'Data Science & AI', 'sg3': 'Engineering & simulation', 'skills.h': 'Skills', 'skills.modeling_h': 'Modelling & development', 'g2.degree': 'Engineering degree', 'g3.degree': 'MSc, double degree', 'g4.date': 'Oct. 2026 – Mar. 2027', 'g4.role': 'Predictive maintenance internship',
     'edu3.t': 'Preparatory classes PCSI / PC*',
     'proj.h': 'Projects',
@@ -79,8 +79,8 @@ const observer = new IntersectionObserver(entries => {
 /* ===================== Cartes projets ===================== */
 const PROJECT_META = {
   btem: {
-    fr: { category: 'Aéronautique · Modélisation', role: 'Mémoire Airbus & Cranfield', contribution: 'Conception du modèle thermique, calibration et pipeline de prédiction', value: '≈ 3 °C', outcome: 'd’erreur de prédiction au toucher' },
-    en: { category: 'Aeronautics · Modelling', role: 'Airbus & Cranfield thesis', contribution: 'Thermal model design, calibration and prediction pipeline', value: '≈ 3 °C', outcome: 'prediction error at touchdown' }
+    fr: { category: 'Aéronautique · Modélisation', role: 'Mémoire Airbus, Safran & Cranfield', contribution: 'Conception du modèle thermique, calibration et pipeline de prédiction', value: '≈ 10 %', outcome: 'd’erreur sur les vols d’essai de validation' },
+    en: { category: 'Aeronautics · Modelling', role: 'Airbus, Safran & Cranfield thesis', contribution: 'Thermal model design, calibration and prediction pipeline', value: '≈ 10%', outcome: 'error on held-out flight tests' }
   },
   pinn: {
     fr: { category: 'IA scientifique · Thermique', role: 'Projet personnel de recherche', contribution: 'Développement des PINN direct, paramétrique et inverse, avec étude d’identifiabilité', value: '±2 K', outcome: 'sur le modèle direct · énergie identifiée à 2 % près' },
@@ -95,16 +95,16 @@ const PROJECT_META = {
     en: { category: 'Applied AI · Healthcare', role: 'Prediction team lead', contribution: 'Prediction team leadership and classifier development', value: '73%', outcome: 'accuracy across 26,950 test stays' }
   },
   rsp: {
-    fr: { category: 'Traitement du signal', role: 'Travaux pratiques, Centrale Lille', contribution: 'STFT, ondelettes, séparation de sources et inpainting', value: '93,5 %', outcome: 'des coefficients bien attribués en séparation de sources' },
-    en: { category: 'Signal processing', role: 'Coursework labs, Centrale Lille', contribution: 'STFT, wavelets, source separation and inpainting', value: '93.5%', outcome: 'of coefficients correctly assigned in source separation' }
+    fr: { category: 'Traitement du signal', role: 'Travail personnel sur un cours de Centrale Lille', contribution: 'STFT, ondelettes, séparation de sources et inpainting', value: '93,5 %', outcome: 'des coefficients bien attribués en séparation de sources' },
+    en: { category: 'Signal processing', role: 'Self-study on a Centrale Lille course', contribution: 'STFT, wavelets, source separation and inpainting', value: '93.5%', outcome: 'of coefficients correctly assigned in source separation' }
   },
   bwb: {
     fr: { category: 'Conception aéronautique', role: 'Responsable intégration moteurs', contribution: 'Intégration propulsive, conception de la nacelle et conformité CS-25', value: '62', outcome: 'étudiants dans une équipe internationale' },
     en: { category: 'Aircraft design', role: 'Engine integration lead', contribution: 'Propulsion integration, nacelle design and CS-25 compliance', value: '62', outcome: 'students in an international team' }
   },
   vrp: {
-    fr: { category: 'Optimisation · Reinforcement Learning', role: 'Projet en équipe de 6', contribution: 'Benchmark reproductible et Q-Learning avec 2-opt', value: '−13 %', outcome: 'sur le coût face à la meilleure référence' },
-    en: { category: 'Optimisation · Reinforcement Learning', role: 'Six-person team project', contribution: 'Reproducible benchmark and Q-Learning with 2-opt', value: '−13%', outcome: 'cost versus the strongest reference method' }
+    fr: { category: 'Optimisation · Reinforcement Learning', role: 'Projet en équipe de 6', contribution: 'Benchmark reproductible et Q-Learning avec 2-opt', value: '−13,8 %', outcome: 'sur le coût face à la meilleure référence' },
+    en: { category: 'Optimisation · Reinforcement Learning', role: 'Six-person team project', contribution: 'Reproducible benchmark and Q-Learning with 2-opt', value: '−13.8%', outcome: 'cost versus the strongest reference method' }
   },
   prophet: {
     fr: { category: 'Séries temporelles', role: 'Projet personnel', contribution: '20 ans de données, modèle Prophet entraîné et évalué', value: '9,7 %', outcome: 'de MAPE sur une année complète de test' },
@@ -127,12 +127,12 @@ const PROJECT_META = {
     en: { category: 'Machine learning', role: 'Coursework labs, Centrale Lille', contribution: 'Regression, classification, trees and PCA', value: '97%', outcome: 'correct classification of digits 3 and 5' }
   },
   tpest: {
-    fr: { category: 'Statistiques', role: 'Travaux pratiques, Centrale Lille', contribution: 'Algorithme EM, mélanges gaussiens et noyaux', value: 'K = 2', outcome: 'composantes retenues par le critère BIC' },
-    en: { category: 'Statistics', role: 'Coursework labs, Centrale Lille', contribution: 'EM algorithm, Gaussian mixtures and kernels', value: 'K = 2', outcome: 'components selected by BIC' }
+    fr: { category: 'Statistiques', role: 'Travail personnel sur un cours de Centrale Lille', contribution: 'Algorithme EM, mélanges gaussiens et noyaux', value: 'K = 2', outcome: 'composantes retenues par le critère BIC' },
+    en: { category: 'Statistics', role: 'Self-study on a Centrale Lille course', contribution: 'EM algorithm, Gaussian mixtures and kernels', value: 'K = 2', outcome: 'components selected by BIC' }
   },
   tpestav: {
-    fr: { category: 'Statistiques bayésiennes', role: 'Travaux pratiques, Centrale Lille', contribution: 'MCMC, Gibbs et inférence variationnelle', value: '÷139', outcome: "de variance par échantillonnage d'importance" },
-    en: { category: 'Bayesian statistics', role: 'Coursework labs, Centrale Lille', contribution: 'MCMC, Gibbs sampling and variational inference', value: '÷139', outcome: 'variance with importance sampling' }
+    fr: { category: 'Statistiques bayésiennes', role: 'Travail personnel sur un cours de Centrale Lille', contribution: 'MCMC, Gibbs et inférence variationnelle', value: '÷139', outcome: "de variance par échantillonnage d'importance" },
+    en: { category: 'Bayesian statistics', role: 'Self-study on a Centrale Lille course', contribution: 'MCMC, Gibbs sampling and variational inference', value: '÷139', outcome: 'variance with importance sampling' }
   },
   tpopt: {
     fr: { category: 'Optimisation', role: 'Travaux pratiques, Centrale Lille', contribution: 'Gradient, Newton, BFGS, KKT, Uzawa et ISTA', value: '10⁻¹⁰', outcome: "d'écart au minimum avec BFGS" },

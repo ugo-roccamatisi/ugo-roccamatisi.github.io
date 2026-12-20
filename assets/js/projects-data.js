@@ -15,9 +15,9 @@ window.PROJECTS = [
     ],
     fr: {
       title: "Température des freins de l'A320 en service",
-      excerpt: "Modèle thermique à 14 nœuds, calibré et validé sur des données de vols commerciaux d’A320.",
-      meta: "Mémoire de recherche, Airbus & Cranfield · mai à août 2026",
-      situation: "Airbus souhaite estimer la température des freins carbone de l'A320 tout au long d'une journée d'exploitation, à partir des seules données enregistrées sur des vols commerciaux en service. Mémoire de recherche mené à Cranfield University avec le soutien d'Airbus.",
+      excerpt: "Modèle thermique à 14 nœuds, calibré sur vol d'essai puis appliqué à des journées de vols commerciaux d’A320.",
+      meta: "Mémoire de recherche, Airbus, Safran & Cranfield · mai à août 2026",
+      situation: "Airbus souhaite estimer la température des freins carbone de l'A320 tout au long d'une journée d'exploitation, à partir des seules données enregistrées sur des vols commerciaux en service. Mémoire de recherche mené à Cranfield University avec Airbus et Safran.",
       task: "Développer un modèle de prédiction complet sur les données de vols commerciaux d'A320 : un capteur de température échantillonné toutes les 30 secondes, et aucune mesure de couple de freinage, l'énergie devant être reconstruite par la cinématique.",
       actions: [
         "Conception d'un modèle thermique à paramètres localisés (14 nœuds) en Python, calibré par Nelder-Mead multi-départ en espace logarithmique, mis au point sur vols d'essai puis appliqué aux vols commerciaux.",
@@ -25,16 +25,16 @@ window.PROJECTS = [
         "Industrialisation en un outil réutilisable : détection robuste du toucher, enveloppe de sensibilité, calibration transférable d'un jour de vol à l'autre."
       ],
       results: [
-        "Précision de l'ordre de 3 °C au toucher sur les vols de validation.",
+        "Erreur moyenne de 9,3 % et 11,4 % sur deux vols d'essai non utilisés pour la calibration (1,4 % sur le vol de calibration), puis de 14 à 20 % sur des journées de vols commerciaux sans mesure de couple.",
         "Pipeline complet livré : segmentation automatique des vols, calibration, prédiction sur la journée, en ligne de commande et application Streamlit.",
         "Présentation dédiée de deux heures des travaux devant un expert en surveillance de l'état des moteurs (41 ans chez Rolls-Royce) et le directeur technique du centre IVHM de Cranfield, en complément de la soutenance."
       ]
     },
     en: {
       title: "In-service A320 brake temperature",
-      excerpt: "A 14-node thermal model calibrated and validated on in-service A320 commercial flight data.",
-      meta: "Research thesis, Airbus & Cranfield · May to Aug. 2026",
-      situation: "Airbus wants to estimate A320 carbon brake temperature throughout a full day of operations, from data recorded on in-service commercial flights alone. Research thesis conducted at Cranfield University with Airbus support.",
+      excerpt: "A 14-node thermal model calibrated on a flight test, then applied to full days of in-service A320 commercial flights.",
+      meta: "Research thesis, Airbus, Safran & Cranfield · May to Aug. 2026",
+      situation: "Airbus wants to estimate A320 carbon brake temperature throughout a full day of operations, from data recorded on in-service commercial flights alone. Research thesis conducted at Cranfield University with Airbus and Safran.",
       task: "Build a complete prediction model on in-service A320 commercial flight data: a temperature sensor sampled every 30 seconds, and no brake torque measurement, so the braking energy must be reconstructed from kinematics.",
       actions: [
         "Designed a lumped-parameter thermal model (14 nodes) in Python, calibrated with multi-start Nelder-Mead in log-space, developed on flight tests then applied to commercial flights.",
@@ -42,7 +42,7 @@ window.PROJECTS = [
         "Industrialised into a reusable tool: robust touchdown detection, sensitivity envelope, calibration transferable from one flight day to another."
       ],
       results: [
-        "Accuracy of about 3 °C at touchdown on validation flights.",
+        "Mean absolute percentage error of 9.3% and 11.4% on two held-out flight tests (1.4% on the calibration flight), then 14 to 20% on full days of commercial flights with no torque measurement.",
         "Complete pipeline delivered: automatic flight segmentation, calibration, full-day prediction, as a command line and a Streamlit app.",
         "Dedicated two-hour presentation of the work to an engine health monitoring expert (41 years at Rolls-Royce) and the Technical Director of Cranfield's IVHM Centre, in addition to the thesis defence."
       ]
@@ -191,7 +191,7 @@ window.PROJECTS = [
     tech: ["Mistral 7B", "llama.cpp", "XGBoost", "TensorFlow", "scikit-learn", "MIMIC-IV"],
     links: [
       { href: "https://github.com/ugo-roccamatisi/fpdm-hospital-ai", label_fr: "Dépôt GitHub", label_en: "GitHub repo" },
-      { href: "https://hal.science/hal-05289706", label_fr: "Article IEEE SMC (HAL)", label_en: "IEEE SMC paper (HAL)" },
+      { href: "https://hal.science/hal-05289706", label_fr: "Article (HAL)", label_en: "Paper (HAL)" },
       { href: "docs/rapport-utilisateur.pdf", label_fr: "Rapport utilisateur", label_en: "User report" },
       { href: "docs/rapport-technique.pdf", label_fr: "Rapport technique", label_en: "Technical report" }
     ],
@@ -219,7 +219,7 @@ window.PROJECTS = [
       results: [
         "Précision globale de 73 % sur la classification de la durée de séjour en 7 catégories (XGBoost, évalué sur 26 950 séjours).",
         "Outil livré à l'hôpital pour mise en production, après 10 itérations avec le personnel médical et plus de 1 800 heures de travail cumulées.",
-        "Approche du projet publiée à la conférence internationale IEEE SMC (Vienne, 2025).",
+        "Article du projet publié en accès ouvert sur HAL.",
         "Code confidentiel à la demande des partenaires hospitaliers ; rapports utilisateur et technique consultables ci-dessous."
       ]
     },
@@ -237,7 +237,7 @@ window.PROJECTS = [
       results: [
         "Overall accuracy of 73% on 7-category length-of-stay classification (XGBoost, evaluated on 26,950 stays).",
         "Tool delivered to the hospital for production use, after 10 iterations with medical staff and over 1,800 hours of cumulative work.",
-        "Project approach published at the IEEE SMC international conference (Vienna, 2025).",
+        "Project paper published in open access on HAL.",
         "Code kept confidential at the hospital partners' request; user and technical reports available below."
       ]
     }
@@ -256,7 +256,7 @@ window.PROJECTS = [
     fr: {
       title: "Représentation des signaux et problèmes inverses",
       excerpt: "Quatre notebooks reproductibles : analyse temps-fréquence, ondelettes, séparation de sources et reconstruction d'images.",
-      meta: "Centrale Lille · travaux pratiques",
+      meta: "Travail personnel · cours de Centrale Lille",
       situation: "Le module relie quatre familles de méthodes souvent étudiées séparément : représentations temps-fréquence, ondelettes, séparation aveugle de sources et résolution de problèmes inverses en imagerie. Les supports initiaux devaient être complétés et rendus entièrement reproductibles.",
       task: "Reconstruire et corriger les quatre travaux pratiques, expliciter les choix numériques et livrer des notebooks capables de s'exécuter de bout en bout dans un environnement documenté.",
       actions: [
@@ -274,7 +274,7 @@ window.PROJECTS = [
     en: {
       title: "Signal representations and inverse problems",
       excerpt: "Four reproducible notebooks covering time-frequency analysis, wavelets, source separation and image reconstruction.",
-      meta: "Centrale Lille · coursework labs",
+      meta: "Self-study · Centrale Lille course material",
       situation: "The module connects four families of methods that are often studied separately: time-frequency representations, wavelets, blind source separation and inverse problems in imaging. The initial material had to be completed and made fully reproducible.",
       task: "Rebuild and correct the four lab notebooks, explain the numerical choices and deliver notebooks that run end to end in a documented environment.",
       actions: [
@@ -299,7 +299,7 @@ window.PROJECTS = [
     gallery: [
       { src: "images/projects/vrp-routes.webp", fr: "Tournées optimisées par recherche tabou : une couleur par véhicule", en: "Routes optimized by tabu search: one colour per vehicle" },
       { src: "images/projects/vrp-benchmark.webp", fr: "Convergence du système multi-agents (instance à 40 clients)", en: "Multi-agent system convergence (40-client instance)" },
-      { src: "images/projects/vrp-qlearning.webp", fr: "Entraînement du Q-Learning en direct dans la démo Streamlit", en: "Live Q-Learning training in the Streamlit demo" }
+      { src: "images/projects/vrp-qlearning.webp", fr: "Entraînement du Q-Learning dans l'application du projet (code non publié)", en: "Q-Learning training in the project application (code not published)" }
     ],
     fr: {
       title: "Tournées de véhicules : méta-heuristiques & Q-Learning",
@@ -314,7 +314,7 @@ window.PROJECTS = [
       ],
       results: [
         "Système multi-agents Top-N réduisant le coût du pool initial de 7 à 26 % selon les combinaisons d'agents.",
-        "Stratégie gagnante : recuit simulé puis Q-Learning tabulaire (2-opt), environ 13 % de mieux que la meilleure méta-heuristique seule sur l'instance à 100 clients."
+        "Stratégie gagnante : recuit simulé puis Q-Learning tabulaire (2-opt), 13,8 % de mieux que la meilleure méta-heuristique seule sur l'instance à 100 clients (code du Q-Learning non publié, détaillé dans le rapport)."
       ]
     },
     en: {
@@ -330,7 +330,7 @@ window.PROJECTS = [
       ],
       results: [
         "Top-N multi-agent system reducing the initial pool cost by 7 to 26% depending on agent combinations.",
-        "Winning strategy: simulated annealing then tabular Q-Learning (2-opt), about 13% better than the best standalone metaheuristic on the 100-client instance."
+        "Winning strategy: simulated annealing then tabular Q-Learning (2-opt), 13.8% better than the best standalone metaheuristic on the 100-client instance (Q-Learning code not published, detailed in the report)."
       ]
     }
   },
@@ -584,7 +584,7 @@ window.PROJECTS = [
     fr: {
       title: "Introduction à l'estimation statistique",
       excerpt: "Algorithme EM, mélanges gaussiens et estimation de densité par noyaux.",
-      meta: "Centrale Lille · travaux pratiques",
+      meta: "Travail personnel · cours de Centrale Lille",
       situation: "Deux travaux pratiques d'estimation de densité, principalement sur les données du geyser Old Faithful : modéliser une distribution inconnue, d'abord de façon paramétrique avec un mélange gaussien, puis de façon non paramétrique.",
       task: "Implémenter les algorithmes, analyser l'influence de leurs réglages et livrer deux notebooks exécutés et commentés.",
       actions: [
@@ -602,7 +602,7 @@ window.PROJECTS = [
     en: {
       title: "Introduction to statistical estimation",
       excerpt: "EM algorithm, Gaussian mixtures and kernel density estimation.",
-      meta: "Centrale Lille · coursework labs",
+      meta: "Self-study · Centrale Lille course material",
       situation: "Two density estimation labs, mainly on the Old Faithful geyser data: modelling an unknown distribution, first parametrically with a Gaussian mixture, then non-parametrically.",
       task: "Implement the algorithms, analyse how their settings affect the results and deliver two executed, commented notebooks.",
       actions: [
@@ -633,7 +633,7 @@ window.PROJECTS = [
     fr: {
       title: "Estimation statistique avancée",
       excerpt: "Monte Carlo, MCMC, échantillonnage de Gibbs et inférence variationnelle.",
-      meta: "Centrale Lille · travaux pratiques",
+      meta: "Travail personnel · cours de Centrale Lille",
       situation: "Quatre travaux pratiques de statistique computationnelle et bayésienne : simuler des lois, estimer par Monte Carlo, puis approcher des lois a posteriori qui n'ont pas de forme explicite.",
       task: "Implémenter chaque méthode en NumPy, vérifier les résultats par rapport à la théorie et interpréter les diagnostics de convergence.",
       actions: [
@@ -651,7 +651,7 @@ window.PROJECTS = [
     en: {
       title: "Advanced statistical estimation",
       excerpt: "Monte Carlo, MCMC, Gibbs sampling and variational inference.",
-      meta: "Centrale Lille · coursework labs",
+      meta: "Self-study · Centrale Lille course material",
       situation: "Four labs in computational and Bayesian statistics: simulating distributions, Monte Carlo estimation, then approximating posterior distributions that have no closed form.",
       task: "Implement each method in NumPy, check the results against theory and interpret convergence diagnostics.",
       actions: [
