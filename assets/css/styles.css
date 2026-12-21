@@ -253,7 +253,7 @@ section[id] { scroll-margin-top: 72px; }
 .case-content { padding: 2.25rem 2.5rem 2.5rem; }
 .case-intro > h3 { max-width: 25ch; margin-top: 0.7rem; color: var(--text); font-size: clamp(1.65rem, 3vw, 2.2rem); font-weight: 400; line-height: 1.16; letter-spacing: -0.01em; }
 .case-meta { max-width: 75ch; margin-top: 0.55rem; color: var(--muted); font-size: 0.83rem; line-height: 1.55; }
-.case-highlight { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 1.5rem; margin-top: 1.45rem; padding: 1rem 1.15rem; border-radius: 20px; background: var(--surface); }
+.case-highlight { display: grid; grid-template-columns: minmax(0,1fr); align-items: center; gap: 1.5rem; margin-top: 1.45rem; padding: 1rem 1.15rem; border-radius: 20px; background: var(--surface); }
 .case-role { color: var(--muted); font-size: 0.86rem; font-weight: 700; }
 .case-kpi { display: flex; align-items: baseline; justify-content: flex-end; gap: 0.55rem; text-align: right; }
 .case-kpi strong { flex: none; color: var(--d-ink); font-size: 1.35rem; font-weight: 500; letter-spacing: -0.025em; }
