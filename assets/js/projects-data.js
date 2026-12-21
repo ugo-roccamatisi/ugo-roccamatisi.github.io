@@ -4,8 +4,7 @@
 window.PROJECTS = [
   {
     id: "btem",
-    fit: "contain",
-    banner: "images/projects/btem-assembly.webp",
+    banner: "images/projects/card-btem.webp",
     tech: ["Python", "SciPy", "Nelder-Mead", "Streamlit"],
     links: [{ href: "https://github.com/ugo-roccamatisi/master-thesis-brake-temperature-estimation-model", label_fr: "Code public assaini", label_en: "Sanitized public code" }],
     gallery: [
@@ -50,8 +49,7 @@ window.PROJECTS = [
   },
   {
     id: "pinn",
-    fit: "contain",
-    banner: "images/projects/btem-day.webp",
+    banner: "images/projects/card-pinn.webp",
     tech: ["Python", "PyTorch", "PINN", "L-BFGS"],
     links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PINN.pdf", label_fr: "Rapport", label_en: "Report" }],
     gallery: [
@@ -98,7 +96,7 @@ window.PROJECTS = [
   },
   {
     id: "bwb",
-    banner: "images/projects/bwb-1.webp",
+    banner: "images/projects/card-bwb.webp",
     tech: ["SolidWorks", "3DEXPERIENCE", "Star-CCM+", "OpenVSP", "EASA CS-25"],
     links: [{ href: "https://github.com/ugo-roccamatisi/bwb-hydrogen-aircraft", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/memoire-BWB.pdf", label_fr: "Mémoire de projet", label_en: "Project report" }],
     gallery: [
@@ -142,7 +140,7 @@ window.PROJECTS = [
   },
   {
     id: "saab",
-    banner: "images/projects/saab-plane.webp",
+    banner: "images/projects/card-saab.webp",
     tech: ["Python", "SciPy", "Welch", "ruptures"],
     links: [
       { href: "https://github.com/ugo-roccamatisi/saab-landing-analysis", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }
@@ -187,7 +185,7 @@ window.PROJECTS = [
   },
   {
     id: "chu",
-    banner: "images/projects/chu-banner.webp",
+    banner: "images/projects/card-chu.webp",
     tech: ["Mistral 7B", "llama.cpp", "XGBoost", "TensorFlow", "scikit-learn", "MIMIC-IV"],
     links: [
       { href: "https://github.com/ugo-roccamatisi/fpdm-hospital-ai", label_fr: "Dépôt GitHub", label_en: "GitHub repo" },
@@ -244,7 +242,7 @@ window.PROJECTS = [
   },
   {
     id: "rsp",
-    banner: "images/projects/rsp-overview.webp",
+    banner: "images/projects/card-rsp.webp",
     tech: ["Python", "SciPy", "PyWavelets", "Jupyter", "NumPy"],
     links: [{ href: "https://github.com/ugo-roccamatisi/signal-representations-and-inverse-problems", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -292,8 +290,7 @@ window.PROJECTS = [
   },
   {
     id: "vrp",
-    fit: "contain",
-    banner: "images/projects/vrp-routes.webp",
+    banner: "images/projects/card-vrp.webp",
     tech: ["Python", "Q-Learning", "Optuna", "Streamlit"],
     links: [{ href: "https://github.com/ugo-roccamatisi/vrp-metaheuristics", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-ICO.pdf", label_fr: "Rapport", label_en: "Report" }],
     gallery: [
@@ -336,7 +333,7 @@ window.PROJECTS = [
   },
   {
     id: "prophet",
-    banner: "images/projects/pjm-map.webp",
+    banner: "images/projects/card-prophet.webp",
     tech: ["Python", "Prophet", "pandas"],
     links: [{ href: "https://github.com/ugo-roccamatisi/energy-forecasting-prophet", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -379,8 +376,7 @@ window.PROJECTS = [
   },
   {
     id: "tpgpt",
-    fit: "contain",
-    banner: "images/projects/tp-gpt.webp",
+    banner: "images/projects/card-tpgpt.webp",
     tech: ["Python", "PyTorch", "Hugging Face"],
     links: [{ href: "https://github.com/ugo-roccamatisi/mini-gpt-transformers", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -426,8 +422,7 @@ window.PROJECTS = [
   },
   {
     id: "tprnn",
-    fit: "contain",
-    banner: "images/projects/tp-rnn.webp",
+    banner: "images/projects/card-tprnn.webp",
     tech: ["Python", "PyTorch", "NumPy"],
     links: [{ href: "https://github.com/ugo-roccamatisi/rnn-weather-forecasting", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -474,8 +469,7 @@ window.PROJECTS = [
   },
   {
     id: "tpfno",
-    fit: "contain",
-    banner: "images/projects/tp-fno.webp",
+    banner: "images/projects/card-tpfno.webp",
     tech: ["Python", "PyTorch", "NeuralOperator"],
     links: [{ href: "https://github.com/ugo-roccamatisi/fourier-neural-operator-darcy", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -522,8 +516,7 @@ window.PROJECTS = [
   },
   {
     id: "tpdec",
-    fit: "contain",
-    banner: "images/projects/tp-decision.webp",
+    banner: "images/projects/card-tpdec.webp",
     tech: ["Python", "scikit-learn", "NumPy", "Matplotlib"],
     links: [{ href: "https://github.com/ugo-roccamatisi/decision-and-machine-learning", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -571,8 +564,7 @@ window.PROJECTS = [
   },
   {
     id: "tpest",
-    fit: "contain",
-    banner: "images/projects/tp-estimation.webp",
+    banner: "images/projects/card-tpest.webp",
     tech: ["Python", "NumPy", "SciPy", "scikit-learn"],
     links: [{ href: "https://github.com/ugo-roccamatisi/statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -620,8 +612,7 @@ window.PROJECTS = [
   },
   {
     id: "tpestav",
-    fit: "contain",
-    banner: "images/projects/tp-estimation-avancee.webp",
+    banner: "images/projects/card-tpestav.webp",
     tech: ["Python", "NumPy", "SciPy", "scikit-learn"],
     links: [{ href: "https://github.com/ugo-roccamatisi/advanced-statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -669,8 +660,7 @@ window.PROJECTS = [
   },
   {
     id: "tpopt",
-    fit: "contain",
-    banner: "images/projects/tp-optimisation.webp",
+    banner: "images/projects/card-tpopt.webp",
     tech: ["Python", "NumPy", "Matplotlib"],
     links: [{ href: "https://github.com/ugo-roccamatisi/numerical-optimization", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
