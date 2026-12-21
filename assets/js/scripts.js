@@ -79,64 +79,64 @@ const observer = new IntersectionObserver(entries => {
 /* ===================== Cartes projets ===================== */
 const PROJECT_META = {
   btem: {
-    fr: { category: 'Aéronautique · Modélisation', role: 'Mémoire Airbus, Safran & Cranfield', contribution: 'Conception du modèle thermique, calibration et pipeline de prédiction', value: '≈ 10 %', outcome: 'd’erreur sur les vols d’essai de validation' },
-    en: { category: 'Aeronautics · Modelling', role: 'Airbus, Safran & Cranfield thesis', contribution: 'Thermal model design, calibration and prediction pipeline', value: '≈ 10%', outcome: 'error on held-out flight tests' }
+    fr: { category: 'Aéronautique · Modélisation', role: 'Mémoire Airbus, Safran & Cranfield', summary: 'Un modèle physique qui prédit la température des freins de l’A320 tout au long d’une journée de vols, à partir des seules données enregistrées en service.', value: '≈ 10 %', outcome: 'd’erreur sur les vols d’essai de validation' },
+    en: { category: 'Aeronautics · Modelling', role: 'Airbus, Safran & Cranfield thesis', summary: 'A physics-based model that predicts A320 brake temperature over a full day of flights, using only data recorded in service.', value: '≈ 10%', outcome: 'error on held-out flight tests' }
   },
   pinn: {
-    fr: { category: 'IA scientifique · Thermique', role: 'Projet personnel de recherche', contribution: 'Développement des PINN direct, paramétrique et inverse, avec étude d’identifiabilité', value: '±2 K', outcome: 'sur le modèle direct · énergie identifiée à 2 % près' },
-    en: { category: 'Scientific AI · Thermal', role: 'Personal research project', contribution: 'Direct, parametric and inverse PINN development, including identifiability analysis', value: '±2 K', outcome: 'on the direct model · energy identified within 2%' }
+    fr: { category: 'IA scientifique · Thermique', role: 'Projet personnel de recherche', summary: 'Des réseaux de neurones guidés par l’équation de la chaleur pour simuler l’échauffement d’une pile de freins et retrouver l’énergie de freinage.', value: '±2 K', outcome: 'sur le modèle direct · énergie identifiée à 2 % près' },
+    en: { category: 'Scientific AI · Thermal', role: 'Personal research project', summary: 'Neural networks guided by the heat equation to simulate a brake stack heating up and recover the braking energy.', value: '±2 K', outcome: 'on the direct model · energy identified within 2%' }
   },
   saab: {
-    fr: { category: 'Données de vol · Signal', role: 'Travaux pratiques, Cranfield University', contribution: 'Analyse spectrale, fusion des capteurs et détection de rupture', value: '±0,02 s', outcome: 'de résolution sur la détection du toucher' },
-    en: { category: 'Flight data · Signal', role: 'Coursework, Cranfield University', contribution: 'Spectral analysis, sensor fusion and change-point detection', value: '±0.02 s', outcome: 'touchdown detection resolution' }
+    fr: { category: 'Données de vol · Signal', role: 'Travaux pratiques, Cranfield University', summary: 'Analyse des accéléromètres d’un Saab 340 pour dater à quelques centièmes de seconde près le moment où les roues touchent la piste.', value: '±0,02 s', outcome: 'de résolution sur la détection du toucher' },
+    en: { category: 'Flight data · Signal', role: 'Coursework, Cranfield University', summary: 'Analysing a Saab 340\'s accelerometers to pinpoint, to within a few hundredths of a second, when the wheels touch the runway.', value: '±0.02 s', outcome: 'touchdown detection resolution' }
   },
   chu: {
-    fr: { category: 'IA appliquée · Santé', role: 'Responsable du pôle prédiction', contribution: 'Pilotage du pôle prédiction et développement du classifieur', value: '73 %', outcome: 'de précision sur 26 950 séjours de test' },
-    en: { category: 'Applied AI · Healthcare', role: 'Prediction team lead', contribution: 'Prediction team leadership and classifier development', value: '73%', outcome: 'accuracy across 26,950 test stays' }
+    fr: { category: 'IA appliquée · Santé', role: 'Responsable du pôle prédiction', summary: 'Une IA locale qui lit les comptes rendus médicaux et prédit la durée d’hospitalisation, pour aider le CHU de Lille à anticiper l’arrivée des patients.', value: '73 %', outcome: 'de précision sur 26 950 séjours de test' },
+    en: { category: 'Applied AI · Healthcare', role: 'Prediction team lead', summary: 'A local AI that reads medical reports and predicts length of stay, helping CHU de Lille anticipate patient flows.', value: '73%', outcome: 'accuracy across 26,950 test stays' }
   },
   rsp: {
-    fr: { category: 'Traitement du signal', role: 'Travail personnel sur un cours de Centrale Lille', contribution: 'STFT, ondelettes, séparation de sources et inpainting', value: '93,5 %', outcome: 'des coefficients bien attribués en séparation de sources' },
-    en: { category: 'Signal processing', role: 'Self-study on a Centrale Lille course', contribution: 'STFT, wavelets, source separation and inpainting', value: '93.5%', outcome: 'of coefficients correctly assigned in source separation' }
+    fr: { category: 'Traitement du signal', role: 'Travail personnel sur un cours de Centrale Lille', summary: 'Analyser et reconstruire des signaux : sons, images bruitées et mélanges de sources séparés grâce au temps-fréquence et aux ondelettes.', value: '93,5 %', outcome: 'des coefficients bien attribués en séparation de sources' },
+    en: { category: 'Signal processing', role: 'Self-study on a Centrale Lille course', summary: 'Analysing and rebuilding signals: sounds, noisy images and mixed sources separated with time-frequency methods and wavelets.', value: '93.5%', outcome: 'of coefficients correctly assigned in source separation' }
   },
   bwb: {
-    fr: { category: 'Conception aéronautique', role: 'Responsable intégration moteurs', contribution: 'Intégration propulsive, conception de la nacelle et conformité CS-25', value: '62', outcome: 'étudiants dans une équipe internationale' },
-    en: { category: 'Aircraft design', role: 'Engine integration lead', contribution: 'Propulsion integration, nacelle design and CS-25 compliance', value: '62', outcome: 'students in an international team' }
+    fr: { category: 'Conception aéronautique', role: 'Responsable intégration moteurs', summary: 'Conception en équipe de 62 d’un avion aile volante à hydrogène. J’y ai mené l’intégration des moteurs, de la CFD à la certification.', value: '62', outcome: 'étudiants dans une équipe internationale' },
+    en: { category: 'Aircraft design', role: 'Engine integration lead', summary: 'A 62-student team designing a hydrogen-powered flying-wing aircraft. I led engine integration, from CFD to certification.', value: '62', outcome: 'students in an international team' }
   },
   vrp: {
-    fr: { category: 'Optimisation · Apprentissage par renforcement', role: 'Projet en équipe de 6', contribution: 'Benchmark reproductible et Q-Learning avec 2-opt', value: '−13,8 %', outcome: 'sur le coût face à la meilleure référence' },
-    en: { category: 'Optimisation · Reinforcement Learning', role: 'Six-person team project', contribution: 'Reproducible benchmark and Q-Learning with 2-opt', value: '−13.8%', outcome: 'cost versus the strongest reference method' }
+    fr: { category: 'Optimisation · Apprentissage par renforcement', role: 'Projet en équipe de 6', summary: 'Comparaison de méthodes d’optimisation et d’apprentissage par renforcement pour organiser au mieux les tournées d’une flotte de véhicules.', value: '−13,8 %', outcome: 'sur le coût face à la meilleure référence' },
+    en: { category: 'Optimisation · Reinforcement Learning', role: 'Six-person team project', summary: 'Comparing optimisation and reinforcement learning methods to plan the best routes for a fleet of vehicles.', value: '−13.8%', outcome: 'cost versus the strongest reference method' }
   },
   prophet: {
-    fr: { category: 'Séries temporelles', role: 'Projet personnel', contribution: '20 ans de données, modèle Prophet entraîné et évalué', value: '9,7 %', outcome: 'de MAPE sur une année complète de test' },
-    en: { category: 'Time series', role: 'Personal project', contribution: '20 years of data, Prophet model trained and evaluated', value: '9.7%', outcome: 'MAPE over a full test year' }
+    fr: { category: 'Séries temporelles', role: 'Projet personnel', summary: 'Prévision de la consommation électrique de l’Est des États-Unis à partir de 20 ans de mesures horaires.', value: '9,7 %', outcome: 'de MAPE sur une année complète de test' },
+    en: { category: 'Time series', role: 'Personal project', summary: 'Forecasting electricity demand in the eastern US from 20 years of hourly measurements.', value: '9.7%', outcome: 'MAPE over a full test year' }
   },
   tpgpt: {
-    fr: { category: 'Deep learning', role: 'Travaux pratiques, Centrale Lille', contribution: 'Attention, GPT, ablations et fine-tuning', value: '10⁻⁷', outcome: "d'écart entre attention naïve et vectorisée" },
-    en: { category: 'Deep learning', role: 'Coursework lab, Centrale Lille', contribution: 'Attention, GPT, ablations and fine-tuning', value: '10⁻⁷', outcome: 'gap between naive and vectorised attention' }
+    fr: { category: 'Deep learning', role: 'Travaux pratiques, Centrale Lille', summary: 'Construction d’un petit GPT pièce par pièce pour comprendre le mécanisme d’attention, puis comparaison avec GPT-2.', value: '10⁻⁷', outcome: "d'écart entre attention naïve et vectorisée" },
+    en: { category: 'Deep learning', role: 'Coursework lab, Centrale Lille', summary: 'Building a small GPT piece by piece to understand attention, then comparing it with GPT-2.', value: '10⁻⁷', outcome: 'gap between naive and vectorised attention' }
   },
   tprnn: {
-    fr: { category: 'Deep learning · Séries temporelles', role: 'Travaux pratiques, Centrale Lille', contribution: 'RNN, GRU, LSTM et scheduled sampling', value: '2,5 °C', outcome: "d'erreur sur la température à 24 h" },
-    en: { category: 'Deep learning · Time series', role: 'Coursework lab, Centrale Lille', contribution: 'RNN, GRU, LSTM and scheduled sampling', value: '2.5 °C', outcome: 'temperature error at 24 h' }
+    fr: { category: 'Deep learning · Séries temporelles', role: 'Travaux pratiques, Centrale Lille', summary: 'Prévision de la météo à Orly avec des réseaux récurrents (RNN, GRU, LSTM), jusqu’à 45 heures à l’avance.', value: '2,5 °C', outcome: "d'erreur sur la température à 24 h" },
+    en: { category: 'Deep learning · Time series', role: 'Coursework lab, Centrale Lille', summary: 'Forecasting the weather at Orly with recurrent networks (RNN, GRU, LSTM), up to 45 hours ahead.', value: '2.5 °C', outcome: 'temperature error at 24 h' }
   },
   tpfno: {
-    fr: { category: 'IA scientifique', role: 'Travaux pratiques, Centrale Lille', contribution: 'TFNO contre U-Net et super-résolution', value: '÷135', outcome: 'de paramètres face au U-Net, pour 30 % d’erreur en moins' },
-    en: { category: 'Scientific AI', role: 'Coursework lab, Centrale Lille', contribution: 'TFNO vs U-Net and super-resolution', value: '÷135', outcome: 'parameters versus the U-Net, with 30% lower error' }
+    fr: { category: 'IA scientifique', role: 'Travaux pratiques, Centrale Lille', summary: 'Un réseau qui apprend à résoudre une équation d’écoulement et reste juste sur des grilles plus fines que celle de l’entraînement.', value: '÷135', outcome: 'de paramètres face au U-Net, pour 30 % d’erreur en moins' },
+    en: { category: 'Scientific AI', role: 'Coursework lab, Centrale Lille', summary: 'A network that learns to solve a flow equation and stays accurate on grids finer than the training grid.', value: '÷135', outcome: 'parameters versus the U-Net, with 30% lower error' }
   },
   tpdec: {
-    fr: { category: 'Machine learning', role: 'Travaux pratiques, Centrale Lille', contribution: 'Régression, classification, arbres et ACP', value: '97 %', outcome: 'de bonnes classifications sur les chiffres 3 et 5' },
-    en: { category: 'Machine learning', role: 'Coursework labs, Centrale Lille', contribution: 'Regression, classification, trees and PCA', value: '97%', outcome: 'correct classification of digits 3 and 5' }
+    fr: { category: 'Machine learning', role: 'Travaux pratiques, Centrale Lille', summary: 'Les bases du machine learning : régression, classification de chiffres manuscrits, arbres de décision et ACP sur des visages.', value: '97 %', outcome: 'de bonnes classifications sur les chiffres 3 et 5' },
+    en: { category: 'Machine learning', role: 'Coursework labs, Centrale Lille', summary: 'Machine learning fundamentals: regression, handwritten digit classification, decision trees and PCA on faces.', value: '97%', outcome: 'correct classification of digits 3 and 5' }
   },
   tpest: {
-    fr: { category: 'Statistiques', role: 'Travail personnel sur un cours de Centrale Lille', contribution: 'Algorithme EM, mélanges gaussiens et noyaux', value: 'K = 2', outcome: 'composantes retenues par le critère BIC' },
-    en: { category: 'Statistics', role: 'Self-study on a Centrale Lille course', contribution: 'EM algorithm, Gaussian mixtures and kernels', value: 'K = 2', outcome: 'components selected by BIC' }
+    fr: { category: 'Statistiques', role: 'Travail personnel sur un cours de Centrale Lille', summary: 'Estimer une distribution inconnue à partir de données : mélanges gaussiens par algorithme EM et estimation par noyaux.', value: 'K = 2', outcome: 'composantes retenues par le critère BIC' },
+    en: { category: 'Statistics', role: 'Self-study on a Centrale Lille course', summary: 'Estimating an unknown distribution from data: Gaussian mixtures with the EM algorithm and kernel density estimation.', value: 'K = 2', outcome: 'components selected by BIC' }
   },
   tpestav: {
-    fr: { category: 'Statistiques bayésiennes', role: 'Travail personnel sur un cours de Centrale Lille', contribution: 'MCMC, Gibbs et inférence variationnelle', value: '÷139', outcome: "de variance par échantillonnage d'importance" },
-    en: { category: 'Bayesian statistics', role: 'Self-study on a Centrale Lille course', contribution: 'MCMC, Gibbs sampling and variational inference', value: '÷139', outcome: 'variance with importance sampling' }
+    fr: { category: 'Statistiques bayésiennes', role: 'Travail personnel sur un cours de Centrale Lille', summary: 'Statistique bayésienne par simulation : Monte Carlo, MCMC, échantillonnage de Gibbs et inférence variationnelle.', value: '÷139', outcome: "de variance par échantillonnage d'importance" },
+    en: { category: 'Bayesian statistics', role: 'Self-study on a Centrale Lille course', summary: 'Bayesian statistics through simulation: Monte Carlo, MCMC, Gibbs sampling and variational inference.', value: '÷139', outcome: 'variance with importance sampling' }
   },
   tpopt: {
-    fr: { category: 'Optimisation', role: 'Travaux pratiques, Centrale Lille', contribution: 'Gradient, Newton, BFGS, KKT, Uzawa et ISTA', value: '10⁻¹⁰', outcome: "d'écart au minimum avec BFGS" },
-    en: { category: 'Optimisation', role: 'Coursework labs, Centrale Lille', contribution: 'Gradient, Newton, BFGS, KKT, Uzawa and ISTA', value: '10⁻¹⁰', outcome: 'gap to the minimum with BFGS' }
+    fr: { category: 'Optimisation', role: 'Travaux pratiques, Centrale Lille', summary: 'Les grands algorithmes d’optimisation numérique, de la descente de gradient à BFGS, jusqu’à l’entraînement parcimonieux d’un petit réseau.', value: '10⁻¹⁰', outcome: "d'écart au minimum avec BFGS" },
+    en: { category: 'Optimisation', role: 'Coursework labs, Centrale Lille', summary: 'The core numerical optimisation algorithms, from gradient descent to BFGS, up to sparse training of a small network.', value: '10⁻¹⁰', outcome: 'gap to the minimum with BFGS' }
   }
 };
 // Domaine de chaque projet : fixe la couleur de sa catégorie et de son résultat
@@ -174,8 +174,7 @@ function projectCard(p, featured) {
     '<div class="proj-body">' +
       '<div class="proj-meta"><span class="proj-category">' + meta.category + '</span></div>' +
       '<h3>' + t.title + '</h3>' +
-      '<p class="proj-contribution">' + meta.contribution + '</p>' +
-      '<div class="proj-outcome"><div><strong>' + meta.value + '</strong><p>' + meta.outcome + '</p></div></div>' +
+      '<p class="proj-summary">' + meta.summary + '</p>' +
       '<div class="proj-footer"><span class="proj-tech">' + cardTech(p.tech, featured).map(tech => '<span>' + tech + '</span>').join('') + '</span><span class="proj-arrow" aria-hidden="true">↗</span></div>' +
     '</div>';
   const activate = () => {
@@ -223,19 +222,21 @@ function openModal(id) {
   const links = (p.links || []).map(l =>
     '<a href="' + l.href + '" target="_blank" rel="noopener noreferrer" class="case-link">' + (LANG === 'fr' ? l.label_fr : l.label_en) + '</a>'
   ).join('');
-  const caseStudy = [
-    ['case.problem', '<p class="star-p">' + t.situation + '</p>', ''],
-    ['case.role', '<p class="star-p">' + t.task + '</p>', ''],
-    ['case.approach', '<ul class="star-ul">' + t.actions.map(x => '<li>' + x + '</li>').join('') + '</ul>', ''],
-    ['case.results', '<ul class="star-ul result-list">' + t.results.map(x => '<li>' + x + '</li>').join('') + '</ul>', ' case-results']
-  ].map(([k, body, className]) => '<section class="case-block' + className + '"><h4>' + T[LANG][k] + '</h4>' + body + '</section>').join('');
-  const gallery = (p.gallery || []).filter(g => g.video || g.src !== p.banner).map(g => {
+  const figures = (p.gallery || []).filter(g => g.video || g.src !== p.banner).map(g => {
     const caption = LANG === 'fr' ? g.fr : g.en;
     const media = g.video
       ? '<video controls preload="metadata" playsinline aria-label="' + caption + '" onerror="this.closest(\'figure\').remove()"><source src="' + g.video + '" type="video/mp4"></video>'
       : '<img src="' + g.src + '" alt="' + caption + '" loading="lazy" onerror="this.closest(\'figure\').remove()">';
     return '<figure class="mgal-fig">' + media + '<figcaption>' + caption + '</figcaption></figure>';
-  }).join('');
+  });
+  // La première image illustre le contexte ; les autres suivent ce qui a été fait
+  const figBlock = list => list.length ? '<div class="case-figs' + (list.length > 1 ? ' is-grid' : '') + '">' + list.join('') + '</div>' : '';
+  const block = (k, body, className = '') => '<section class="case-block' + className + '"><h4>' + T[LANG][k] + '</h4>' + body + '</section>';
+  const caseStudy =
+    block('case.problem', '<p class="star-p">' + t.situation + '</p>' + figBlock(figures.slice(0, 1))) +
+    block('case.role', '<p class="star-p">' + t.task + '</p>') +
+    block('case.approach', '<ul class="star-ul">' + t.actions.map(x => '<li>' + x + '</li>').join('') + '</ul>' + figBlock(figures.slice(1))) +
+    block('case.results', '<ul class="star-ul result-list">' + t.results.map(x => '<li>' + x + '</li>').join('') + '</ul>', ' case-results');
   document.getElementById('modal-content').innerHTML =
     '<div class="case-hero proj-banner' + (p.fit === 'contain' ? ' fit-contain' : '') + '"><img src="' + p.banner + '" alt="" onerror="this.remove()"></div>' +
     '<div class="case-content">' +
@@ -244,9 +245,7 @@ function openModal(id) {
         '<p class="case-meta">' + t.meta + '</p>' +
         '<div class="case-highlight"><span class="case-role">' + meta.role + '</span><div class="case-kpi"><strong>' + meta.value + '</strong><span>' + meta.outcome + '</span></div></div>' +
       '</header>' +
-      '<div class="case-layout"><div class="case-narrative">' + caseStudy + '</div>' +
-        (gallery ? '<aside class="case-media"><h4>' + T[LANG]['modal.gallery'] + '</h4><div class="mgal">' + gallery + '</div></aside>' : '') +
-      '</div>' +
+      '<div class="case-narrative">' + caseStudy + '</div>' +
       '<footer class="case-resources"><h4>' + T[LANG]['modal.resources'] + '</h4>' +
         '<div class="case-resources-row"><div><span class="case-resource-label">' + T[LANG]['modal.tech'] + '</span><div class="case-tech">' + p.tech.map(x => '<span>' + x + '</span>').join('') + '</div></div>' +
         (links ? '<div class="case-links">' + links + '</div>' : '') + '</div>' +
