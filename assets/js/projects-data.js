@@ -4,7 +4,8 @@
 window.PROJECTS = [
   {
     id: "btem",
-    banner: "images/projects/scene-btem.webp",
+    fit: "contain",
+    banner: "images/projects/btem-assembly.webp",
     tech: ["Python", "SciPy", "Nelder-Mead", "Streamlit"],
     links: [{ href: "https://github.com/ugo-roccamatisi/master-thesis-brake-temperature-estimation-model", label_fr: "Code public assaini", label_en: "Sanitized public code" }],
     gallery: [
@@ -49,7 +50,8 @@ window.PROJECTS = [
   },
   {
     id: "pinn",
-    banner: "images/projects/scene-pinn.webp",
+    fit: "contain",
+    banner: "images/projects/btem-day.webp",
     tech: ["Python", "PyTorch", "PINN", "L-BFGS"],
     links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PINN.pdf", label_fr: "Rapport", label_en: "Report" }],
     gallery: [
@@ -96,11 +98,10 @@ window.PROJECTS = [
   },
   {
     id: "bwb",
-    banner: "images/projects/scene-bwb.webp",
+    banner: "images/projects/bwb-1.webp",
     tech: ["SolidWorks", "3DEXPERIENCE", "Star-CCM+", "OpenVSP", "EASA CS-25"],
     links: [{ href: "https://github.com/ugo-roccamatisi/bwb-hydrogen-aircraft", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/memoire-BWB.pdf", label_fr: "Mémoire de projet", label_en: "Project report" }],
     gallery: [
-      { src: "images/projects/bwb-1.webp", fr: "Vue d'ensemble de l'avion aile volante à hydrogène", en: "Overview of the hydrogen flying-wing aircraft" },
       { src: "images/projects/bwb-2.webp", fr: "Coupe du turboréacteur BW-25", en: "BW-25 turbofan cross-section" },
       { src: "images/projects/bwb-3.webp", fr: "Nacelle et soufflante", en: "Nacelle and fan" },
       { src: "images/projects/bwb-4.webp", fr: "Architecture structurale du G-VEGA", en: "G-VEGA structural layout" },
@@ -141,13 +142,12 @@ window.PROJECTS = [
   },
   {
     id: "saab",
-    banner: "images/projects/scene-saab.webp",
+    banner: "images/projects/saab-plane.webp",
     tech: ["Python", "SciPy", "Welch", "ruptures"],
     links: [
       { href: "https://github.com/ugo-roccamatisi/saab-landing-analysis", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }
     ],
     gallery: [
-      { src: "images/projects/saab-plane.webp", fr: "Le Saab 340 de Cranfield utilisé pour les essais en vol", en: "Cranfield's Saab 340 used for the flight tests" },
       { src: "images/projects/saab-psd.webp", fr: "PSD de Welch post-toucher : les deux capteurs comparés", en: "Post-touchdown Welch PSD: both sensors compared" },
       { src: "images/projects/saab-spectro.webp", fr: "Spectrogrammes temps-fréquence autour du toucher", en: "Time-frequency spectrograms around touchdown" },
       { src: "images/projects/saab-changepoint.webp", fr: "Détection de rupture RBF vs estimation par pic d'amplitude", en: "RBF change-point detection vs amplitude-peak estimate" }
@@ -187,7 +187,7 @@ window.PROJECTS = [
   },
   {
     id: "chu",
-    banner: "images/projects/scene-chu.webp",
+    banner: "images/projects/chu-banner.webp",
     tech: ["Mistral 7B", "llama.cpp", "XGBoost", "TensorFlow", "scikit-learn", "MIMIC-IV"],
     links: [
       { href: "https://github.com/ugo-roccamatisi/fpdm-hospital-ai", label_fr: "Dépôt GitHub", label_en: "GitHub repo" },
@@ -196,7 +196,6 @@ window.PROJECTS = [
       { href: "docs/rapport-technique.pdf", label_fr: "Rapport technique", label_en: "Technical report" }
     ],
     gallery: [
-      { src: "images/projects/chu-banner.webp", fr: "Vue d'ensemble du projet avec le CHU de Lille", en: "Project overview with CHU de Lille" },
       { src: "images/projects/chu-prediction.webp", fr: "Démo de bout en bout : texte clinique en entrée, durée de séjour prédite avec probabilités", en: "End-to-end demo: clinical text in, predicted length of stay with probabilities" },
       { src: "images/projects/chu-llm.webp", fr: "Extraction structurée par le LLM : compte rendu médical vers JSON", en: "LLM structured extraction: medical report to JSON" },
       { src: "images/projects/chu-mimic.webp", fr: "Préparation des données MIMIC-IV : sélection des tables et colonnes", en: "MIMIC-IV data preparation: table and column selection" },
@@ -245,11 +244,10 @@ window.PROJECTS = [
   },
   {
     id: "rsp",
-    banner: "images/projects/scene-rsp.webp",
+    banner: "images/projects/rsp-overview.webp",
     tech: ["Python", "SciPy", "PyWavelets", "Jupyter", "NumPy"],
     links: [{ href: "https://github.com/ugo-roccamatisi/signal-representations-and-inverse-problems", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/rsp-overview.webp", fr: "Vue d'ensemble des quatre travaux pratiques", en: "Overview of the four labs" },
       { src: "images/projects/rsp-spectrogram.webp", fr: "Analyse temps-fréquence : spectrogramme d'un enregistrement d'oiseau", en: "Time-frequency analysis: spectrogram of a bird recording" },
       { src: "images/projects/rsp-wavelet.webp", fr: "Décomposition en ondelettes 2D d'une image", en: "2D wavelet decomposition of an image" },
       { src: "images/projects/rsp-source-separation.webp", fr: "Séparation aveugle de sources : détection des directions de mélange dans le plan temps-fréquence", en: "Blind source separation: mixture-direction detection in the time-frequency plane" },
@@ -294,7 +292,8 @@ window.PROJECTS = [
   },
   {
     id: "vrp",
-    banner: "images/projects/scene-vrp.webp",
+    fit: "contain",
+    banner: "images/projects/vrp-routes.webp",
     tech: ["Python", "Q-Learning", "Optuna", "Streamlit"],
     links: [{ href: "https://github.com/ugo-roccamatisi/vrp-metaheuristics", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-ICO.pdf", label_fr: "Rapport", label_en: "Report" }],
     gallery: [
@@ -337,11 +336,10 @@ window.PROJECTS = [
   },
   {
     id: "prophet",
-    banner: "images/projects/scene-prophet.webp",
+    banner: "images/projects/pjm-map.webp",
     tech: ["Python", "Prophet", "pandas"],
     links: [{ href: "https://github.com/ugo-roccamatisi/energy-forecasting-prophet", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/pjm-map.webp", fr: "Le réseau PJM Interconnection, dans l'Est des États-Unis", en: "The PJM Interconnection grid in the eastern US" },
       { src: "images/projects/prophet-forecast.webp", fr: "Mars 2017 : prédiction vs réalité", en: "March 2017: forecast vs reality" },
       { src: "images/projects/prophet-histo.webp", fr: "20 ans de données et zone de prévision", en: "20 years of data and the forecast zone" },
       { src: "images/projects/prophet-saison.webp", fr: "Composantes apprises : tendance et saisonnalités", en: "Learned components: trend and seasonalities" }
@@ -381,11 +379,11 @@ window.PROJECTS = [
   },
   {
     id: "tpgpt",
-    banner: "images/projects/scene-tpgpt.webp",
+    fit: "contain",
+    banner: "images/projects/tp-gpt.webp",
     tech: ["Python", "PyTorch", "Hugging Face"],
     links: [{ href: "https://github.com/ugo-roccamatisi/mini-gpt-transformers", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-gpt.webp", fr: "Vue d'ensemble du mini-GPT", en: "Mini-GPT overview" },
       { src: "images/projects/tpgpt-ablations.webp", fr: "Ablations : courbes de validation et effet de chaque modification", en: "Ablations: validation curves and effect of each change" },
       { src: "images/projects/tpgpt-loss.webp", fr: "Entraînement du mini-GPT de référence sur Tiny Shakespeare", en: "Training the reference mini-GPT on Tiny Shakespeare" }
     ],
@@ -428,11 +426,11 @@ window.PROJECTS = [
   },
   {
     id: "tprnn",
-    banner: "images/projects/scene-tprnn.webp",
+    fit: "contain",
+    banner: "images/projects/tp-rnn.webp",
     tech: ["Python", "PyTorch", "NumPy"],
     links: [{ href: "https://github.com/ugo-roccamatisi/rnn-weather-forecasting", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-rnn.webp", fr: "Vue d'ensemble de la prévision par réseaux récurrents", en: "Recurrent network forecasting overview" },
       { src: "images/projects/tprnn-zoom.webp", fr: "Prévision de la température à 3 h sur six jours du jeu de test", en: "3-hour temperature forecast over six days of the test set" },
       { src: "images/projects/tprnn-training.webp", fr: "Courbes d'apprentissage du GRU face à la persistance", en: "GRU learning curves against persistence" },
       { src: "images/projects/tprnn-horizon.webp", fr: "Prévision libre : teacher forcing contre scheduled sampling selon l'horizon", en: "Free-running forecast: teacher forcing vs scheduled sampling by horizon" }
@@ -476,11 +474,11 @@ window.PROJECTS = [
   },
   {
     id: "tpfno",
-    banner: "images/projects/scene-tpfno.webp",
+    fit: "contain",
+    banner: "images/projects/tp-fno.webp",
     tech: ["Python", "PyTorch", "NeuralOperator"],
     links: [{ href: "https://github.com/ugo-roccamatisi/fourier-neural-operator-darcy", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-fno.webp", fr: "Vue d'ensemble : perméabilité en entrée, pression en sortie", en: "Overview: permeability in, pressure out" },
       { src: "images/projects/tpfno-resolution.webp", fr: "Généralisation en résolution et effet du nombre de modes de Fourier", en: "Resolution generalisation and effect of the number of Fourier modes" },
       { src: "images/projects/tpfno-zeroshot.webp", fr: "Test en 32×32 sans réentraînement : U-Net contre TFNO", en: "Zero-shot 32×32 test: U-Net vs TFNO" },
       { src: "images/projects/tpfno-rollout.webp", fr: "Bonus Navier-Stokes : déroulé autorégressif sur 20 pas de temps", en: "Navier-Stokes bonus: autoregressive rollout over 20 time steps" }
@@ -524,11 +522,11 @@ window.PROJECTS = [
   },
   {
     id: "tpdec",
-    banner: "images/projects/scene-tpdec.webp",
+    fit: "contain",
+    banner: "images/projects/tp-decision.webp",
     tech: ["Python", "scikit-learn", "NumPy", "Matplotlib"],
     links: [{ href: "https://github.com/ugo-roccamatisi/decision-and-machine-learning", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-decision.webp", fr: "Vue d'ensemble des quatre travaux pratiques", en: "Overview of the four labs" },
       { src: "images/projects/tpdec-ridge.webp", fr: "Chemin de régularisation ridge : coefficients en fonction de α", en: "Ridge regularisation path: coefficients as a function of α" },
       { src: "images/projects/tpdec-confusion.webp", fr: "Matrice de confusion de la régression logistique sur les chiffres 3 et 5", en: "Logistic regression confusion matrix on digits 3 and 5" },
       { src: "images/projects/tpdec-regions.webp", fr: "Arbre de décision et régions de décision sur les pétales (Iris)", en: "Decision tree and decision regions on petal features (Iris)" },
@@ -573,11 +571,11 @@ window.PROJECTS = [
   },
   {
     id: "tpest",
-    banner: "images/projects/scene-tpest.webp",
+    fit: "contain",
+    banner: "images/projects/tp-estimation.webp",
     tech: ["Python", "NumPy", "SciPy", "scikit-learn"],
     links: [{ href: "https://github.com/ugo-roccamatisi/statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-estimation.webp", fr: "Vue d'ensemble des deux travaux pratiques", en: "Overview of the two labs" },
       { src: "images/projects/tpest-em.webp", fr: "Algorithme EM : convergence de la log-vraisemblance et composantes du mélange", en: "EM algorithm: log-likelihood convergence and mixture components" },
       { src: "images/projects/tpest-bic.webp", fr: "Critère BIC selon le nombre de composantes K", en: "BIC as a function of the number of components K" },
       { src: "images/projects/tpest-noyaux.webp", fr: "Même largeur de bande, six noyaux différents", en: "Same bandwidth, six different kernels" },
@@ -622,11 +620,11 @@ window.PROJECTS = [
   },
   {
     id: "tpestav",
-    banner: "images/projects/scene-tpestav.webp",
+    fit: "contain",
+    banner: "images/projects/tp-estimation-avancee.webp",
     tech: ["Python", "NumPy", "SciPy", "scikit-learn"],
     links: [{ href: "https://github.com/ugo-roccamatisi/advanced-statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-estimation-avancee.webp", fr: "Vue d'ensemble des quatre travaux pratiques", en: "Overview of the four labs" },
       { src: "images/projects/tpestav-importance.webp", fr: "Monte Carlo standard et échantillonnage d'importance pour une probabilité rare", en: "Standard Monte Carlo and importance sampling for a rare-event probability" },
       { src: "images/projects/tpestav-mh.webp", fr: "Metropolis-Hastings : traces et histogrammes pour trois échelles de proposition", en: "Metropolis-Hastings: traces and histograms for three proposal scales" },
       { src: "images/projects/tpestav-gibbs.webp", fr: "Bayesian LASSO : lois a posteriori des coefficients et intervalles crédibles à 95 %", en: "Bayesian LASSO: coefficient posteriors and 95% credible intervals" },
@@ -671,11 +669,11 @@ window.PROJECTS = [
   },
   {
     id: "tpopt",
-    banner: "images/projects/scene-tpopt.webp",
+    fit: "contain",
+    banner: "images/projects/tp-optimisation.webp",
     tech: ["Python", "NumPy", "Matplotlib"],
     links: [{ href: "https://github.com/ugo-roccamatisi/numerical-optimization", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-optimisation.webp", fr: "Vue d'ensemble des quatre travaux pratiques", en: "Overview of the four labs" },
       { src: "images/projects/tpopt-conditionnement.webp", fr: "Gradient à pas optimal : zigzag quand le conditionnement augmente (C = 8)", en: "Optimal-step gradient descent: zigzagging as conditioning worsens (C = 8)" },
       { src: "images/projects/tpopt-newton.webp", fr: "Itérés de la méthode de Newton vers le minimum (1, 1)", en: "Newton iterates converging to the minimum (1, 1)" },
       { src: "images/projects/tpopt-contraintes.webp", fr: "Ensemble admissible et lignes de niveau du problème sous contraintes", en: "Feasible set and level lines of the constrained problem" },
