@@ -51,7 +51,7 @@ window.PROJECTS = [
   {
     id: "pinn",
     fit: "contain",
-    banner: "images/projects/btem-day.webp",
+    banner: "images/projects/vue-pinn.webp",
     tech: ["Python", "PyTorch", "PINN", "L-BFGS"],
     links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PINN.pdf", label_fr: "Rapport", label_en: "Report" }],
     gallery: [
@@ -187,7 +187,7 @@ window.PROJECTS = [
   },
   {
     id: "chu",
-    banner: "images/projects/chu-banner.webp",
+    banner: "images/projects/vue-chu.webp",
     tech: ["Mistral 7B", "llama.cpp", "XGBoost", "TensorFlow", "scikit-learn", "MIMIC-IV"],
     links: [
       { href: "https://github.com/ugo-roccamatisi/fpdm-hospital-ai", label_fr: "Dépôt GitHub", label_en: "GitHub repo" },
@@ -244,10 +244,11 @@ window.PROJECTS = [
   },
   {
     id: "rsp",
-    banner: "images/projects/rsp-overview.webp",
+    banner: "images/projects/vue-rsp.webp",
     tech: ["Python", "SciPy", "PyWavelets", "Jupyter", "NumPy"],
     links: [{ href: "https://github.com/ugo-roccamatisi/signal-representations-and-inverse-problems", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
+      { src: "images/projects/rsp-overview.webp", fr: "Vue d'ensemble des quatre travaux pratiques", en: "Overview of the four labs" },
       { src: "images/projects/rsp-spectrogram.webp", fr: "Analyse temps-fréquence : spectrogramme d'un enregistrement d'oiseau", en: "Time-frequency analysis: spectrogram of a bird recording" },
       { src: "images/projects/rsp-wavelet.webp", fr: "Décomposition en ondelettes 2D d'une image", en: "2D wavelet decomposition of an image" },
       { src: "images/projects/rsp-source-separation.webp", fr: "Séparation aveugle de sources : détection des directions de mélange dans le plan temps-fréquence", en: "Blind source separation: mixture-direction detection in the time-frequency plane" },
@@ -293,7 +294,7 @@ window.PROJECTS = [
   {
     id: "vrp",
     fit: "contain",
-    banner: "images/projects/vrp-routes.webp",
+    banner: "images/projects/vue-vrp.webp",
     tech: ["Python", "Q-Learning", "Optuna", "Streamlit"],
     links: [{ href: "https://github.com/ugo-roccamatisi/vrp-metaheuristics", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-ICO.pdf", label_fr: "Rapport", label_en: "Report" }],
     gallery: [
@@ -336,10 +337,11 @@ window.PROJECTS = [
   },
   {
     id: "prophet",
-    banner: "images/projects/pjm-map.webp",
+    banner: "images/projects/vue-prophet.webp",
     tech: ["Python", "Prophet", "pandas"],
     links: [{ href: "https://github.com/ugo-roccamatisi/energy-forecasting-prophet", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
+      { src: "images/projects/pjm-map.webp", fr: "Le réseau PJM Interconnection, dans l'Est des États-Unis", en: "The PJM Interconnection grid in the eastern US" },
       { src: "images/projects/prophet-forecast.webp", fr: "Mars 2017 : prédiction vs réalité", en: "March 2017: forecast vs reality" },
       { src: "images/projects/prophet-histo.webp", fr: "20 ans de données et zone de prévision", en: "20 years of data and the forecast zone" },
       { src: "images/projects/prophet-saison.webp", fr: "Composantes apprises : tendance et saisonnalités", en: "Learned components: trend and seasonalities" }
@@ -380,7 +382,7 @@ window.PROJECTS = [
   {
     id: "tpgpt",
     fit: "contain",
-    banner: "images/projects/tp-gpt.webp",
+    banner: "images/projects/vue-tpgpt.webp",
     tech: ["Python", "PyTorch", "Hugging Face"],
     links: [{ href: "https://github.com/ugo-roccamatisi/mini-gpt-transformers", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
@@ -427,10 +429,11 @@ window.PROJECTS = [
   {
     id: "tprnn",
     fit: "contain",
-    banner: "images/projects/tp-rnn.webp",
+    banner: "images/projects/vue-tprnn.webp",
     tech: ["Python", "PyTorch", "NumPy"],
     links: [{ href: "https://github.com/ugo-roccamatisi/rnn-weather-forecasting", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
+      { src: "images/projects/tp-rnn.webp", fr: "Erreur de température à 24 h et 45 h selon le modèle", en: "Temperature error at 24 h and 45 h for each model" },
       { src: "images/projects/tprnn-zoom.webp", fr: "Prévision de la température à 3 h sur six jours du jeu de test", en: "3-hour temperature forecast over six days of the test set" },
       { src: "images/projects/tprnn-training.webp", fr: "Courbes d'apprentissage du GRU face à la persistance", en: "GRU learning curves against persistence" },
       { src: "images/projects/tprnn-horizon.webp", fr: "Prévision libre : teacher forcing contre scheduled sampling selon l'horizon", en: "Free-running forecast: teacher forcing vs scheduled sampling by horizon" }
@@ -475,10 +478,11 @@ window.PROJECTS = [
   {
     id: "tpfno",
     fit: "contain",
-    banner: "images/projects/tp-fno.webp",
+    banner: "images/projects/vue-tpfno.webp",
     tech: ["Python", "PyTorch", "NeuralOperator"],
     links: [{ href: "https://github.com/ugo-roccamatisi/fourier-neural-operator-darcy", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
+      { src: "images/projects/tp-fno.webp", fr: "Vue d'ensemble : perméabilité en entrée, pression en sortie", en: "Overview: permeability in, pressure out" },
       { src: "images/projects/tpfno-resolution.webp", fr: "Généralisation en résolution et effet du nombre de modes de Fourier", en: "Resolution generalisation and effect of the number of Fourier modes" },
       { src: "images/projects/tpfno-zeroshot.webp", fr: "Test en 32×32 sans réentraînement : U-Net contre TFNO", en: "Zero-shot 32×32 test: U-Net vs TFNO" },
       { src: "images/projects/tpfno-rollout.webp", fr: "Bonus Navier-Stokes : déroulé autorégressif sur 20 pas de temps", en: "Navier-Stokes bonus: autoregressive rollout over 20 time steps" }
@@ -522,11 +526,11 @@ window.PROJECTS = [
   },
   {
     id: "tpdec",
-    fit: "contain",
-    banner: "images/projects/tp-decision.webp",
+    banner: "images/projects/vue-tpdec.webp",
     tech: ["Python", "scikit-learn", "NumPy", "Matplotlib"],
     links: [{ href: "https://github.com/ugo-roccamatisi/decision-and-machine-learning", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
+      { src: "images/projects/tp-decision.webp", fr: "Visages propres obtenus par ACP", en: "Eigenfaces obtained with PCA" },
       { src: "images/projects/tpdec-ridge.webp", fr: "Chemin de régularisation ridge : coefficients en fonction de α", en: "Ridge regularisation path: coefficients as a function of α" },
       { src: "images/projects/tpdec-confusion.webp", fr: "Matrice de confusion de la régression logistique sur les chiffres 3 et 5", en: "Logistic regression confusion matrix on digits 3 and 5" },
       { src: "images/projects/tpdec-regions.webp", fr: "Arbre de décision et régions de décision sur les pétales (Iris)", en: "Decision tree and decision regions on petal features (Iris)" },
@@ -571,11 +575,11 @@ window.PROJECTS = [
   },
   {
     id: "tpest",
-    fit: "contain",
-    banner: "images/projects/tp-estimation.webp",
+    banner: "images/projects/vue-tpest.webp",
     tech: ["Python", "NumPy", "SciPy", "scikit-learn"],
     links: [{ href: "https://github.com/ugo-roccamatisi/statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
+      { src: "images/projects/tp-estimation.webp", fr: "Densité estimée par noyaux gaussiens (KDE 2D)", en: "Density estimated with Gaussian kernels (2D KDE)" },
       { src: "images/projects/tpest-em.webp", fr: "Algorithme EM : convergence de la log-vraisemblance et composantes du mélange", en: "EM algorithm: log-likelihood convergence and mixture components" },
       { src: "images/projects/tpest-bic.webp", fr: "Critère BIC selon le nombre de composantes K", en: "BIC as a function of the number of components K" },
       { src: "images/projects/tpest-noyaux.webp", fr: "Même largeur de bande, six noyaux différents", en: "Same bandwidth, six different kernels" },
@@ -669,11 +673,11 @@ window.PROJECTS = [
   },
   {
     id: "tpopt",
-    fit: "contain",
-    banner: "images/projects/tp-optimisation.webp",
+    banner: "images/projects/vue-tpopt.webp",
     tech: ["Python", "NumPy", "Matplotlib"],
     links: [{ href: "https://github.com/ugo-roccamatisi/numerical-optimization", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
+      { src: "images/projects/tp-optimisation.webp", fr: "Trajet de la descente de gradient sur les lignes de niveau (C = 4)", en: "Gradient descent path over the level lines (C = 4)" },
       { src: "images/projects/tpopt-conditionnement.webp", fr: "Gradient à pas optimal : zigzag quand le conditionnement augmente (C = 8)", en: "Optimal-step gradient descent: zigzagging as conditioning worsens (C = 8)" },
       { src: "images/projects/tpopt-newton.webp", fr: "Itérés de la méthode de Newton vers le minimum (1, 1)", en: "Newton iterates converging to the minimum (1, 1)" },
       { src: "images/projects/tpopt-contraintes.webp", fr: "Ensemble admissible et lignes de niveau du problème sous contraintes", en: "Feasible set and level lines of the constrained problem" },
