@@ -52,7 +52,7 @@ window.PROJECTS = [
     id: "pinn",
     fit: "contain",
     banner: "images/projects/vue-pinn.webp",
-    article: "articles/pinn/",
+    article: "docs/article-PINN.pdf",
     tech: ["Python", "PyTorch", "PINN", "L-BFGS"],
     links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PINN.pdf", label_fr: "Premier rapport", label_en: "First report" }],
     gallery: [

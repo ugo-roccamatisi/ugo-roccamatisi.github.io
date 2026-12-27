@@ -15,7 +15,7 @@ const T = {
     'edu3.t': 'Classe préparatoire PCSI / PC*',
     'proj.h': 'Projets',
     'proj.intro': "Des études de cas concrètes, de la modélisation physique à l'IA appliquée.", 'proj.other': 'Autres projets', 'proj.other_intro': 'Conception aéronautique, optimisation et prévision',
-    'proj.more': 'Voir l’étude de cas', 'case.article': 'Lire l’article (en anglais)', 'modal.tech': 'Technologies', 'modal.gallery': 'Visuels du projet', 'modal.resources': 'Ressources', 'case.results': 'Résultats', 'case.problem': 'Contexte', 'case.role': 'Objectif', 'case.approach': "Ce que j'ai fait", 'case.prev': 'Projet précédent', 'case.next': 'Projet suivant', 'case.back': 'Retour aux projets', 'contact.p': "Une question sur mes projets, une proposition ou une collaboration\u00a0? Écrivez-moi, je réponds volontiers.",
+    'proj.more': 'Voir l’étude de cas', 'case.article': 'Lire l’article (PDF)', 'modal.tech': 'Technologies', 'modal.gallery': 'Visuels du projet', 'modal.resources': 'Ressources', 'case.results': 'Résultats', 'case.problem': 'Contexte', 'case.role': 'Objectif', 'case.approach': "Ce que j'ai fait", 'case.prev': 'Projet précédent', 'case.next': 'Projet suivant', 'case.back': 'Retour aux projets', 'contact.p': "Une question sur mes projets, une proposition ou une collaboration\u00a0? Écrivez-moi, je réponds volontiers.",
     'footer': '© 2026 Ugo Roccamatisi'
   },
   en: {
@@ -33,7 +33,7 @@ const T = {
     'edu3.t': 'Preparatory classes PCSI / PC*',
     'proj.h': 'Projects',
     'proj.intro': 'Concrete case studies, from physical modelling to applied AI.', 'proj.other': 'Other projects', 'proj.other_intro': 'Aircraft design, optimisation and forecasting',
-    'proj.more': 'View case study', 'case.article': 'Read the article', 'modal.tech': 'Technologies', 'modal.gallery': 'Project visuals', 'modal.resources': 'Resources', 'case.results': 'Results', 'case.problem': 'Context', 'case.role': 'Goal', 'case.approach': 'What I did', 'case.prev': 'Previous project', 'case.next': 'Next project', 'case.back': 'Back to projects', 'contact.p': "A question about my projects, a proposal or a collaboration? Write to me, I'll be glad to answer.",
+    'proj.more': 'View case study', 'case.article': 'Read the article (PDF, in French)', 'modal.tech': 'Technologies', 'modal.gallery': 'Project visuals', 'modal.resources': 'Resources', 'case.results': 'Results', 'case.problem': 'Context', 'case.role': 'Goal', 'case.approach': 'What I did', 'case.prev': 'Previous project', 'case.next': 'Next project', 'case.back': 'Back to projects', 'contact.p': "A question about my projects, a proposal or a collaboration? Write to me, I'll be glad to answer.",
     'footer': '© 2026 Ugo Roccamatisi'
   }
 };
@@ -244,7 +244,7 @@ function openModal(id) {
         '<h3 id="modal-title">' + t.title + '</h3>' +
         '<p class="case-meta">' + t.meta + '</p>' +
         '<div class="case-highlight"><span class="case-role">' + meta.role + '</span></div>' +
-        (p.article ? '<a class="btn btn-primary case-article" href="' + p.article + '">' + T[LANG]['case.article'] + '</a>' : '') +
+        (p.article ? '<a class="btn btn-primary case-article" target="_blank" rel="noopener" href="' + p.article + '">' + T[LANG]['case.article'] + '</a>' : '') +
       '</header>' +
       '<div class="case-narrative">' + caseStudy + '</div>' +
       '<footer class="case-resources"><h4>' + T[LANG]['modal.resources'] + '</h4>' +
