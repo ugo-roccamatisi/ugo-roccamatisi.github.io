@@ -54,46 +54,32 @@ window.PROJECTS = [
     banner: "images/projects/vue-pinn.webp",
     article: "docs/article-PINN.pdf",
     tech: ["Python", "PyTorch", "PINN", "L-BFGS"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PINN.pdf", label_fr: "Premier rapport", label_en: "First report" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/btem-stack.webp", fr: "Géométrie 1D : 5 stators et 4 rotors, interfaces de friction et convection", en: "1D geometry: 5 stators and 4 rotors, friction interfaces and convection" },
-      { src: "images/projects/btem-2d.webp", fr: "Champ de température T(z, r), solveur axisymétrique de validation", en: "Temperature field T(z, r), axisymmetric validation solver" },
-      { src: "images/projects/btem-pinn-archi.webp", fr: "Architecture du PINN : ansatz analytique + réseau, pertes auto-équilibrées", en: "PINN architecture: analytic ansatz + network, self-balanced losses" },
-      { src: "images/projects/btem-day.webp", fr: "Journée de rotations enchaînées : limite décollage 150 °C et cycle limite", en: "A day of chained rotations: 150 °C takeoff limit and limit cycle" },
-      { src: "images/projects/btem-inverse.webp", fr: "Problème inverse : énergie identifiée à 2 % près depuis un capteur bruité", en: "Inverse problem: energy identified within 2% from a noisy sensor" }
+      { src: "images/projects/pinn-geometrie.webp", fr: "La pile modélisée : 5 stators (S) et 4 rotors (R), chauffés à leurs 8 interfaces de friction", en: "The modelled stack: 5 stators (S) and 4 rotors (R), heated at their 8 friction interfaces" },
+      { src: "images/projects/pinn-non-lineaire.webp", fr: "Propriétés variables avec la température : le réseau suit la référence, 49 K sous le modèle linéaire", en: "Temperature-dependent properties: the network follows the reference, 49 K below the linear model" },
+      { src: "images/projects/pinn-200-scenarios.webp", fr: "Un seul réseau testé sur 200 scénarios : ce qu'il gagne, et là où il se trompe encore", en: "One network tested on 200 scenarios: what it gains, and where it still fails" }
     ],
     fr: {
       title: "PINN pour la thermique d'une pile de freins",
       excerpt: "Du problème direct au problème inverse, avec une vérité terrain numérique entièrement maîtrisée.",
       meta: "Projet personnel de recherche · été 2026",
-      situation: "Projet personnel mené en marge du mémoire : que peut réellement apporter un PINN (réseau de neurones informé par la physique) à la thermique d'une pile de freins d'A320, et où sont ses limites ? Les données sont entièrement synthétiques, donc publiables.",
-      task: "Construire la réponse de bout en bout, du problème direct au problème inverse, en documentant honnêtement chaque échec.",
-      actions: [
-        "<b>Vérité terrain.</b> Simulation par volumes finis (1D axial, 9 disques), validée par un solveur axisymétrique 2D.",
-        "<b>PINN à ansatz analytique.</b> La fonction de Green, la méthode des images et une série de cosinus portent la partie connue de la solution : le réseau n'apprend que ce qui échappe au calcul, la physique non linéaire et les paramètres inconnus.",
-        "<b>Difficulté croissante.</b> Fenêtre longue, physique non linéaire, version paramétrique, journée complète de rotations, puis problème inverse avec étude d'identifiabilité."
-      ],
+      situation: "Que peut vraiment apporter un réseau de neurones guidé par la physique (PINN) au calcul de la température des freins d'un A320 ? J'ai cherché la réponse sur un modèle simplifié, avec des données entièrement synthétiques, en comparant chaque fois le réseau à une solution de référence.",
       results: [
-        "<b>Modèle direct.</b> Moins de 0,1 K d'erreur moyenne sur le cas linéaire. La version non linéaire capte la baisse du pic de 49 K que le modèle linéaire ne voit pas, avec 15 K d'erreur maximale.",
-        "<b>Modèle paramétrique.</b> Un seul réseau pour toute une famille de freinages : les pics sont prédits à 5 K près sur 200 scénarios jamais vus. Le refroidissement dérive (10,5 K d'erreur médiane, 110 K dans le pire cas).",
-        "<b>Problème inverse.</b> Énergie de freinage retrouvée à environ 1 % près avec 5 minutes de mesures bruitées. Séparer les deux convections demande des mesures longues et un modèle très précis."
+        "<b>Là où il est utile.</b> Quand les propriétés du carbone varient avec la température, le réseau capte la baisse du pic de 49 K qu'un modèle linéaire ne voit pas, avec 15 K d'erreur maximale.",
+        "<b>Là où il atteint ses limites.</b> Un seul réseau pour 200 scénarios prédit les pics à 5 K près, mais dérive au refroidissement (10,5 K d'erreur médiane, 110 K dans le pire cas).",
+        "<b>En sens inverse.</b> Il retrouve l'énergie du freinage à environ 1 % près à partir de 5 minutes de mesures bruitées."
       ]
     },
     en: {
       title: "PINNs for brake stack thermal modelling",
       excerpt: "From the direct to the inverse problem, using fully controlled numerical ground truth.",
       meta: "Personal research project · summer 2026",
-      situation: "Personal project alongside the thesis: what can a PINN (physics-informed neural network) really bring to the thermal modelling of an A320 brake stack, and where are its limits? The data are fully synthetic, hence publishable.",
-      task: "Build the answer end to end, from the direct to the inverse problem, honestly documenting every failure.",
-      actions: [
-        "<b>Ground truth.</b> Finite-volume simulation (1D axial, 9 discs), validated by a 2D axisymmetric solver.",
-        "<b>PINN with an analytic ansatz.</b> A Green function, the method of images and a cosine series carry the known part of the solution: the network only learns what analysis cannot reach, the nonlinear physics and the unknown parameters.",
-        "<b>Step-by-step extensions.</b> Long window, nonlinear physics, parametric version, full day of rotations, then the inverse problem with an identifiability study."
-      ],
+      situation: "What can a physics-informed neural network (PINN) really add to the computation of an A320's brake temperature? I looked for the answer on a simplified model with fully synthetic data, comparing the network with a reference solution at every step.",
       results: [
-        "<b>Direct model.</b> Mean error below 0.1 K on the linear case. The nonlinear version captures the 49 K peak reduction that the linear model misses, with a maximum error of 15 K.",
-        "<b>Parametric model.</b> A single network covers a whole family of landings: peaks are predicted within 5 K on 200 unseen scenarios. Cooling drifts (median error of 10.5 K, 110 K in the worst case).",
-        "<b>Inverse problem.</b> Braking energy recovered to about 1% from 5 minutes of noisy data. Separating the two convection terms needs long records and a very accurate model."
+        "<b>Where it helps.</b> When carbon properties vary with temperature, the network captures the 49 K peak reduction that a linear model misses, with a maximum error of 15 K.",
+        "<b>Where it reaches its limits.</b> A single network predicts the peaks of 200 scenarios within 5 K, but drifts during cooling (median error of 10.5 K, 110 K in the worst case).",
+        "<b>In reverse.</b> It recovers the braking energy to about 1% from 5 minutes of noisy data."
       ]
     }
   },

@@ -232,18 +232,22 @@ function openModal(id) {
   // La première image illustre le contexte ; les autres suivent ce qui a été fait
   const figBlock = list => list.length ? '<div class="case-figs' + (list.length > 1 ? ' is-grid' : '') + '">' + list.join('') + '</div>' : '';
   const block = (k, body, className = '') => '<section class="case-block' + className + '"><h4>' + T[LANG][k] + '</h4>' + body + '</section>';
-  const caseStudy =
+  // Avec un article, la fiche se limite au contexte et aux résultats : le détail est dans le PDF
+  const results = '<ul class="star-ul result-list">' + t.results.map(x => '<li>' + x + '</li>').join('') + '</ul>';
+  const caseStudy = p.article ?
+    block('case.problem', '<p class="star-p">' + t.situation + '</p>' + figBlock(figures.slice(0, 1))) +
+    block('case.results', results + figures.slice(1).map(f => figBlock([f])).join(''), ' case-results') :
     block('case.problem', '<p class="star-p">' + t.situation + '</p>' + figBlock(figures.slice(0, 1))) +
     block('case.role', '<p class="star-p">' + t.task + '</p>') +
     block('case.approach', '<ul class="star-ul">' + t.actions.map(x => '<li>' + x + '</li>').join('') + '</ul>' + figBlock(figures.slice(1))) +
-    block('case.results', '<ul class="star-ul result-list">' + t.results.map(x => '<li>' + x + '</li>').join('') + '</ul>', ' case-results');
+    block('case.results', results, ' case-results');
   document.getElementById('modal-content').innerHTML =
     '<div class="case-hero proj-banner' + (p.fit === 'contain' ? ' fit-contain' : '') + '"><img src="' + p.banner + '" alt="" onerror="this.remove()"></div>' +
     '<div class="case-content">' +
       '<header class="case-intro" data-domain="' + (PROJECT_DOMAIN[id] || 'aero') + '"><span class="proj-category">' + meta.category + '</span>' +
         '<h3 id="modal-title">' + t.title + '</h3>' +
         '<p class="case-meta">' + t.meta + '</p>' +
-        '<div class="case-highlight"><span class="case-role">' + meta.role + '</span></div>' +
+        (p.article ? '' : '<div class="case-highlight"><span class="case-role">' + meta.role + '</span></div>') +
         (p.article ? '<a class="btn btn-primary case-article" target="_blank" rel="noopener" href="' + p.article + '">' + T[LANG]['case.article'] + '</a>' : '') +
       '</header>' +
       '<div class="case-narrative">' + caseStudy + '</div>' +
