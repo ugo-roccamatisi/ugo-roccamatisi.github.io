@@ -318,3 +318,8 @@ section[id] { scroll-margin-top: 72px; }
 
 /* Travaux pratiques : trois cartes par ligne en grand écran */
 @media (min-width: 1024px) { #tp-project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- Articles ---------- */
+.proj-meta { display: flex; align-items: center; gap: 0.5rem; }
+.proj-article { padding: 0.1rem 0.6rem; border: 1px solid var(--outline); border-radius: 999px; background: #fff; color: var(--text); font-size: 0.75rem; font-weight: 500; line-height: 1.5; }
+.case-article { margin-top: 1.25rem; }

@@ -52,8 +52,9 @@ window.PROJECTS = [
     id: "pinn",
     fit: "contain",
     banner: "images/projects/vue-pinn.webp",
+    article: "articles/pinn/",
     tech: ["Python", "PyTorch", "PINN", "L-BFGS"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PINN.pdf", label_fr: "Rapport", label_en: "Report" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PINN.pdf", label_fr: "Premier rapport", label_en: "First report" }],
     gallery: [
       { src: "images/projects/btem-stack.webp", fr: "Géométrie 1D : 5 stators et 4 rotors, interfaces de friction et convection", en: "1D geometry: 5 stators and 4 rotors, friction interfaces and convection" },
       { src: "images/projects/btem-2d.webp", fr: "Champ de température T(z, r), solveur axisymétrique de validation", en: "Temperature field T(z, r), axisymmetric validation solver" },
@@ -73,9 +74,9 @@ window.PROJECTS = [
         "<b>Difficulté croissante.</b> Fenêtre longue, physique non linéaire, version paramétrique, journée complète de rotations, puis problème inverse avec étude d'identifiabilité."
       ],
       results: [
-        "<b>Modèle direct.</b> Erreur de ±2 K ; la version non linéaire capte une baisse du pic de 49 K que le modèle linéaire ne voit pas.",
-        "<b>Modèle paramétrique.</b> Un seul réseau reste à ±15 K sur 2 h pour des scénarios jamais vus, et s'enchaîne sur une journée complète (limite de 150 °C au décollage, cycle limite).",
-        "<b>Problème inverse.</b> Énergie de freinage retrouvée à 2 % près avec 5 minutes de mesures bruitées ; la répartition de la convection s'avère impossible à identifier depuis un capteur central."
+        "<b>Modèle direct.</b> Moins de 0,1 K d'erreur moyenne sur le cas linéaire. La version non linéaire capte la baisse du pic de 49 K que le modèle linéaire ne voit pas, avec 15 K d'erreur maximale.",
+        "<b>Modèle paramétrique.</b> Un seul réseau pour toute une famille de freinages : les pics sont prédits à 5 K près sur 200 scénarios jamais vus. Le refroidissement dérive (10,5 K d'erreur médiane, 110 K dans le pire cas).",
+        "<b>Problème inverse.</b> Énergie de freinage retrouvée à environ 1 % près avec 5 minutes de mesures bruitées. Séparer les deux convections demande des mesures longues et un modèle très précis."
       ]
     },
     en: {
@@ -90,9 +91,9 @@ window.PROJECTS = [
         "<b>Step-by-step extensions.</b> Long window, nonlinear physics, parametric version, full day of rotations, then the inverse problem with an identifiability study."
       ],
       results: [
-        "<b>Direct model.</b> Within ±2 K; the nonlinear version captures a 49 K peak reduction that the linear model misses.",
-        "<b>Parametric model.</b> A single network stays within ±15 K over 2 h on unseen scenarios and chains into a full day (150 °C takeoff limit, limit cycle).",
-        "<b>Inverse problem.</b> Braking energy recovered within 2% from 5 minutes of noisy data; the convective split turns out to be unidentifiable from a central sensor."
+        "<b>Direct model.</b> Mean error below 0.1 K on the linear case. The nonlinear version captures the 49 K peak reduction that the linear model misses, with a maximum error of 15 K.",
+        "<b>Parametric model.</b> A single network covers a whole family of landings: peaks are predicted within 5 K on 200 unseen scenarios. Cooling drifts (median error of 10.5 K, 110 K in the worst case).",
+        "<b>Inverse problem.</b> Braking energy recovered to about 1% from 5 minutes of noisy data. Separating the two convection terms needs long records and a very accurate model."
       ]
     }
   },
