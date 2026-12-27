@@ -56,9 +56,9 @@ window.PROJECTS = [
     tech: ["Python", "PyTorch", "PINN", "L-BFGS"],
     links: [{ href: "https://github.com/ugo-roccamatisi/pinn-brake-stack", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/pinn-geometrie.webp", fr: "La pile modélisée : 5 stators (S) et 4 rotors (R), chauffés à leurs 8 interfaces de friction", en: "The modelled stack: 5 stators (S) and 4 rotors (R), heated at their 8 friction interfaces" },
-      { src: "images/projects/pinn-non-lineaire.webp", fr: "Propriétés variables avec la température : le réseau suit la référence, 49 K sous le modèle linéaire", en: "Temperature-dependent properties: the network follows the reference, 49 K below the linear model" },
-      { src: "images/projects/pinn-200-scenarios.webp", fr: "Un seul réseau testé sur 200 scénarios : ce qu'il gagne, et là où il se trompe encore", en: "One network tested on 200 scenarios: what it gains, and where it still fails" }
+      { src: "images/projects/pinn-geometrie.webp", src_en: "images/projects/pinn-geometrie-en.webp", fr: "La pile modélisée : 5 stators (S) et 4 rotors (R), chauffés à leurs 8 interfaces de friction", en: "The modelled stack: 5 stators (S) and 4 rotors (R), heated at their 8 friction interfaces" },
+      { src: "images/projects/pinn-non-lineaire.webp", src_en: "images/projects/pinn-non-lineaire-en.webp", fr: "Propriétés variables avec la température : le réseau suit la référence, 49 K sous le modèle linéaire", en: "Temperature-dependent properties: the network follows the reference, 49 K below the linear model" },
+      { src: "images/projects/pinn-200-scenarios.webp", src_en: "images/projects/pinn-200-scenarios-en.webp", fr: "Un seul réseau testé sur 200 scénarios : ce qu'il gagne, et là où il se trompe encore", en: "One network tested on 200 scenarios: what it gains, and where it still fails" }
     ],
     fr: {
       title: "PINN pour la thermique d'une pile de freins",
@@ -67,7 +67,7 @@ window.PROJECTS = [
       situation: "Que peut vraiment apporter un réseau de neurones guidé par la physique (PINN) au calcul de la température des freins d'un A320 ? J'ai cherché la réponse sur un modèle simplifié, avec des données entièrement synthétiques, en comparant chaque fois le réseau à une solution de référence.",
       results: [
         "<b>Là où il est utile.</b> Quand les propriétés du carbone varient avec la température, le réseau capte la baisse du pic de 49 K qu'un modèle linéaire ne voit pas, avec 15 K d'erreur maximale.",
-        "<b>Là où il atteint ses limites.</b> Un seul réseau pour 200 scénarios prédit les pics à 5 K près, mais dérive au refroidissement (10,5 K d'erreur médiane, 110 K dans le pire cas).",
+        "<b>Là où il atteint ses limites.</b> Un seul réseau pour 200 scénarios garde des pics exacts, mais dérive au refroidissement (12,6 K d'erreur médiane, 123 K dans le pire cas).",
         "<b>En sens inverse.</b> Il retrouve l'énergie du freinage à environ 1 % près à partir de 5 minutes de mesures bruitées."
       ]
     },
@@ -78,7 +78,7 @@ window.PROJECTS = [
       situation: "What can a physics-informed neural network (PINN) really add to the computation of an A320's brake temperature? I looked for the answer on a simplified model with fully synthetic data, comparing the network with a reference solution at every step.",
       results: [
         "<b>Where it helps.</b> When carbon properties vary with temperature, the network captures the 49 K peak reduction that a linear model misses, with a maximum error of 15 K.",
-        "<b>Where it reaches its limits.</b> A single network predicts the peaks of 200 scenarios within 5 K, but drifts during cooling (median error of 10.5 K, 110 K in the worst case).",
+        "<b>Where it reaches its limits.</b> A single network keeps the peaks of 200 scenarios accurate, but drifts during cooling (median error of 12.6 K, 123 K in the worst case).",
         "<b>In reverse.</b> It recovers the braking energy to about 1% from 5 minutes of noisy data."
       ]
     }

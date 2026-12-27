@@ -226,7 +226,7 @@ function openModal(id) {
     const caption = LANG === 'fr' ? g.fr : g.en;
     const media = g.video
       ? '<video controls preload="metadata" playsinline aria-label="' + caption + '" onerror="this.closest(\'figure\').remove()"><source src="' + g.video + '" type="video/mp4"></video>'
-      : '<img src="' + g.src + '" alt="' + caption + '" loading="lazy" onerror="this.closest(\'figure\').remove()">';
+      : '<img src="' + (LANG === 'en' && g.src_en || g.src) + '" alt="' + caption + '" loading="lazy" onerror="this.closest(\'figure\').remove()">';
     return '<figure class="mgal-fig">' + media + '<figcaption>' + caption + '</figcaption></figure>';
   });
   // La première image illustre le contexte ; les autres suivent ce qui a été fait
