@@ -466,48 +466,34 @@ window.PROJECTS = [
     id: "tpfno",
     fit: "contain",
     banner: "images/projects/vue-tpfno.webp",
+    article: "docs/article-FNO.pdf",
     tech: ["Python", "PyTorch", "NeuralOperator"],
     links: [{ href: "https://github.com/ugo-roccamatisi/fourier-neural-operator-darcy", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-fno.webp", fr: "Vue d'ensemble : perméabilité en entrée, pression en sortie", en: "Overview: permeability in, pressure out" },
-      { src: "images/projects/tpfno-resolution.webp", fr: "Généralisation en résolution et effet du nombre de modes de Fourier", en: "Resolution generalisation and effect of the number of Fourier modes" },
-      { src: "images/projects/tpfno-zeroshot.webp", fr: "Test en 32×32 sans réentraînement : U-Net contre TFNO", en: "Zero-shot 32×32 test: U-Net vs TFNO" },
-      { src: "images/projects/tpfno-rollout.webp", fr: "Bonus Navier-Stokes : déroulé autorégressif sur 20 pas de temps", en: "Navier-Stokes bonus: autoregressive rollout over 20 time steps" }
+      { src: "images/projects/fno-cartes.webp", src_en: "images/projects/fno-cartes-en.webp", fr: "Un cas de test sur la grille fine : le U-Net se trompe d'amplitude, sauf si on le fait passer par la grille d'entraînement", en: "One test case on the fine grid: the U-Net gets the amplitude wrong, unless it goes through the training grid" },
+      { src: "images/projects/fno-erreurs.webp", src_en: "images/projects/fno-erreurs-en.webp", fr: "Erreur de chaque entraînement : une simple interpolation remet les trois réseaux au même niveau", en: "Error of every training run: simple interpolation brings the three networks back to the same level" },
+      { src: "images/projects/fno-modes.webp", src_en: "images/projects/fno-modes-en.webp", fr: "Avec trop de modes de Fourier, l'erreur augmente sur la grille fine sans que la grille d'entraînement le montre", en: "With too many Fourier modes, the error grows on the fine grid while the training grid shows nothing" }
     ],
     fr: {
       title: "Fourier Neural Operator sur l'écoulement de Darcy",
-      excerpt: "Apprentissage d'opérateurs : TFNO contre U-Net et super-résolution sans réentraînement.",
-      meta: "Centrale Lille · travaux pratiques",
-      situation: "Travail pratique du cours de deep learning sur l'apprentissage d'opérateurs : apprendre la relation entre un champ de perméabilité et le champ de pression solution de l'équation de Darcy.",
-      task: "Comparer un Fourier Neural Operator tensorisé (TFNO) à un U-Net, y compris sur des grilles plus fines que celle d'entraînement, et isoler l'effet de chaque réglage.",
-      actions: [
-        "Entraînement d'un TFNO et d'un U-Net avec la bibliothèque NeuralOperator, puis évaluation en 16×16 et en 32×32 sans réentraînement.",
-        "Ablations sur deux graines, un paramètre à la fois : perte L2 ou H1, nombre de modes de Fourier, largeur, profondeur, TFNO ou FNO complet, volume de données.",
-        "Vérification physique sur le flux −a∇u, puis bonus Navier-Stokes : un FNO à un pas déroulé sur 20 pas de temps."
-      ],
+      excerpt: "Un FNO change-t-il vraiment de résolution ? Comparaison avec des U-Net et une simple interpolation.",
+      meta: "Centrale Lille · travail pratique approfondi",
+      situation: "Un opérateur neuronal de Fourier (FNO) apprend à résoudre une équation d'écoulement sur une grille grossière, puis s'utilise sur une grille plus fine sans réentraînement. Partant d'un travail pratique, j'ai voulu mesurer ce que cela apporte vraiment, face à des U-Net bien réglés et à une simple interpolation.",
       results: [
-        "En 16×16, le TFNO réduit l'erreur L2 relative de 30 % (0,19 contre 0,27) avec 135 fois moins de paramètres.",
-        "En 32×32 sans réentraînement, le TFNO reste à 0,20 alors que l'erreur du U-Net triple (0,78).",
-        "Avec 1 000 échantillons et 50 époques, l'erreur du TFNO descend à 0,08 en 16×16.",
-        "Trop de modes de Fourier dégradent la généralisation en résolution."
+        "<b>Sur la grille d'entraînement.</b> L'écart est faible : 7,9 % d'erreur pour le FNO, 9,9 % pour un U-Net deux fois plus petit.",
+        "<b>Sur une grille plus fine.</b> Le FNO tient (10,9 %) là où les U-Net échouent, mais interpoler le résultat de la grille grossière fait encore mieux pour la pression (8,2 %).",
+        "<b>Son vrai point fort.</b> Le FNO utilisé directement est meilleur sur le flux : 29,4 % d'erreur contre 33,8 % après interpolation."
       ]
     },
     en: {
       title: "Fourier Neural Operator on Darcy flow",
-      excerpt: "Operator learning: TFNO vs U-Net and zero-shot super-resolution.",
-      meta: "Centrale Lille · coursework lab",
-      situation: "A deep learning lab on operator learning: learning the map from a permeability field to the pressure field that solves the Darcy equation.",
-      task: "Compare a tensorised Fourier Neural Operator (TFNO) with a U-Net, including on grids finer than the training grid, and isolate the effect of each setting.",
-      actions: [
-        "Training a TFNO and a U-Net with the NeuralOperator library, then evaluating at 16×16 and at 32×32 without retraining.",
-        "Ablations over two seeds, one parameter at a time: L2 or H1 loss, number of Fourier modes, width, depth, TFNO or full FNO, data budget.",
-        "Physical check on the flux −a∇u, then a Navier-Stokes bonus: a one-step FNO rolled out over 20 time steps."
-      ],
+      excerpt: "Does an FNO really change resolution? A comparison with U-Nets and simple interpolation.",
+      meta: "Centrale Lille · extended coursework lab",
+      situation: "A Fourier neural operator (FNO) learns to solve a flow equation on a coarse grid, then runs on a finer grid without retraining. Starting from a coursework lab, I wanted to measure what this really brings, against well-tuned U-Nets and simple interpolation.",
       results: [
-        "At 16×16, the TFNO lowers the relative L2 error by 30% (0.19 vs 0.27) with 135 times fewer parameters.",
-        "At 32×32 without retraining, the TFNO stays at 0.20 while the U-Net error triples (0.78).",
-        "With 1,000 samples and 50 epochs, the TFNO error drops to 0.08 at 16×16.",
-        "Too many Fourier modes hurt resolution generalisation."
+        "<b>On the training grid.</b> The gap is small: 7.9% error for the FNO, 9.9% for a U-Net half its size.",
+        "<b>On a finer grid.</b> The FNO holds (10.9%) where the U-Nets fail, but interpolating the coarse-grid result does even better on the pressure (8.2%).",
+        "<b>Where it really helps.</b> Used directly, the FNO is better on the flux: 29.4% error against 33.8% after interpolation."
       ]
     }
   },

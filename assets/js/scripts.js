@@ -119,8 +119,8 @@ const PROJECT_META = {
     en: { category: 'Deep learning · Time series', role: 'Coursework lab, Centrale Lille', summary: 'Forecasting the weather at Orly with recurrent networks (RNN, GRU, LSTM), up to 45 hours ahead.' }
   },
   tpfno: {
-    fr: { category: 'IA scientifique', role: 'Travaux pratiques, Centrale Lille', summary: 'Un réseau qui apprend à résoudre une équation d’écoulement et reste juste sur des grilles plus fines que celle de l’entraînement.' },
-    en: { category: 'Scientific AI', role: 'Coursework lab, Centrale Lille', summary: 'A network that learns to solve a flow equation and stays accurate on grids finer than the training grid.' }
+    fr: { category: 'IA scientifique', role: 'Travaux pratiques, Centrale Lille', summary: 'Un réseau entraîné sur une grille grossière reste-t-il fiable sur une grille plus fine ? Comparaison avec des U-Net et une simple interpolation.' },
+    en: { category: 'Scientific AI', role: 'Coursework lab, Centrale Lille', summary: 'Does a network trained on a coarse grid stay reliable on a finer one? A comparison with U-Nets and simple interpolation.' }
   },
   tpdec: {
     fr: { category: 'Machine learning', role: 'Travaux pratiques, Centrale Lille', summary: 'Les bases du machine learning : régression, classification de chiffres manuscrits, arbres de décision et ACP sur des visages.' },
