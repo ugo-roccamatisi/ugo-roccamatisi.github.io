@@ -417,48 +417,34 @@ window.PROJECTS = [
     id: "tprnn",
     fit: "contain",
     banner: "images/projects/vue-tprnn.webp",
+    article: "docs/article-Orly.pdf",
     tech: ["Python", "PyTorch", "NumPy"],
     links: [{ href: "https://github.com/ugo-roccamatisi/rnn-weather-forecasting", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
     gallery: [
-      { src: "images/projects/tp-rnn.webp", fr: "Erreur de température à 24 h et 45 h selon le modèle", en: "Temperature error at 24 h and 45 h for each model" },
-      { src: "images/projects/tprnn-zoom.webp", fr: "Prévision de la température à 3 h sur six jours du jeu de test", en: "3-hour temperature forecast over six days of the test set" },
-      { src: "images/projects/tprnn-training.webp", fr: "Courbes d'apprentissage du GRU face à la persistance", en: "GRU learning curves against persistence" },
-      { src: "images/projects/tprnn-horizon.webp", fr: "Prévision libre : teacher forcing contre scheduled sampling selon l'horizon", en: "Free-running forecast: teacher forcing vs scheduled sampling by horizon" }
+      { src: "images/projects/orly-echeances.webp", src_en: "images/projects/orly-echeances-en.webp", fr: "Erreur selon l'échéance : entraîné à un pas, le GRU finit au niveau de la climatologie", en: "Error against the horizon: trained one step ahead, the GRU ends up level with climatology" },
+      { src: "images/projects/orly-amplitude.webp", src_en: "images/projects/orly-amplitude-en.webp", fr: "Le GRU à un pas exagère les écarts à la normale. Les corriger suffit à réduire l'erreur", en: "The one-step GRU exaggerates departures from normal. Correcting them is enough to reduce the error" },
+      { src: "images/projects/orly-exemples.webp", src_en: "images/projects/orly-exemples-en.webp", fr: "Deux prévisions à 45 heures, en hiver et en été", en: "Two 45-hour forecasts, in winter and in summer" }
     ],
     fr: {
       title: "Réseaux récurrents pour la prévision météo",
-      excerpt: "RNN, GRU et LSTM sur les mesures de la station d'Orly, jusqu'au scheduled sampling.",
-      meta: "Centrale Lille · travaux pratiques",
-      situation: "Travail pratique du cours de deep learning sur des données météo réelles : sept variables mesurées toutes les 3 heures à Orly entre 2010 et 2023.",
-      task: "Construire des modèles récurrents en PyTorch, les comparer à des références simples et rendre les prévisions à plusieurs pas robustes à leurs propres erreurs.",
-      actions: [
-        "Comparaison des cellules RNN, GRU et LSTM : formes, états et nombre de paramètres.",
-        "Préparation des données : normalisation sur le seul jeu d'entraînement, fenêtres glissantes qui évitent les trous de mesure, séparation chronologique.",
-        "Prévision à un pas puis prévision libre jusqu'à 45 h, face à la persistance et à la persistance journalière, puis entraînement par scheduled sampling."
-      ],
+      excerpt: "Prévoir la météo d'Orly à 45 heures : ce que gagne un GRU à apprendre sur ses propres prévisions.",
+      meta: "Centrale Lille · travail pratique approfondi",
+      situation: "Un réseau récurrent entraîné à prédire la mesure suivante peut prévoir plus loin en relisant ses propres prévisions, mais il se dégrade vite. Partant d'un travail pratique sur treize ans de mesures à Orly, j'ai voulu savoir ce qui corrige vraiment ce défaut, face à de bonnes références et avec cinq essais par réseau.",
       results: [
-        "Prévision à 3 h : erreur réduite d'environ 35 % par rapport à la persistance avec un petit GRU.",
-        "Scheduled sampling : erreur en prévision libre réduite de 15 % à architecture égale.",
-        "Meilleur résultat : 2,5 °C d'erreur sur la température à 24 h et 3,1 °C à 45 h.",
-        "Entraîné en teacher forcing, un petit modèle fait moins bien que la persistance journalière au-delà de 24 h."
+        "<b>Apprendre sur ses prévisions.</b> À 45 heures, l'erreur sur la température passe de 3,83 à 3,19 °C, soit 17 % de moins. Un entraînement plus long ne donne pas ce gain.",
+        "<b>D'où vient le gain.</b> Entraîné à un pas, le GRU exagère les écarts à la normale. Corriger leur amplitude suffit à le ramener à 3,12 °C.",
+        "<b>Face à une bonne référence.</b> Avec la date et l'heure, le GRU atteint 3,02 °C et une simple régression linéaire 3,16 °C."
       ]
     },
     en: {
       title: "Recurrent networks for weather forecasting",
-      excerpt: "RNN, GRU and LSTM on Orly weather station data, up to scheduled sampling.",
-      meta: "Centrale Lille · coursework lab",
-      situation: "A deep learning lab on real weather data: seven variables measured every 3 hours at Orly airport between 2010 and 2023.",
-      task: "Build recurrent models in PyTorch, compare them with simple baselines and make multi-step forecasts robust to their own errors.",
-      actions: [
-        "Comparison of RNN, GRU and LSTM cells: shapes, states and parameter counts.",
-        "Data preparation: normalisation on the training set only, sliding windows that skip measurement gaps, chronological split.",
-        "One-step forecasting, then free-running forecasts up to 45 h against persistence and daily persistence, then training with scheduled sampling."
-      ],
+      excerpt: "Forecasting the weather at Orly 45 hours ahead: what a GRU gains by learning from its own forecasts.",
+      meta: "Centrale Lille · extended coursework lab",
+      situation: "A recurrent network trained to predict the next measurement can look further ahead by reading its own forecasts, but it degrades quickly. Starting from a coursework lab on thirteen years of measurements at Orly, I wanted to find out what really fixes this, against good baselines and with five runs per network.",
       results: [
-        "3-hour forecast: error reduced by about 35% compared with persistence using a small GRU.",
-        "Scheduled sampling: free-running error reduced by 15% at equal architecture.",
-        "Best result: 2.5 °C temperature error at 24 h and 3.1 °C at 45 h.",
-        "Trained with teacher forcing, a small model does worse than daily persistence beyond 24 h."
+        "<b>Learning from its own forecasts.</b> At 45 hours, the temperature error drops from 3.83 to 3.19 °C, or 17% less. Longer training does not bring this gain.",
+        "<b>Where the gain comes from.</b> Trained one step ahead, the GRU exaggerates departures from normal. Correcting their size is enough to bring it down to 3.12 °C.",
+        "<b>Against a good baseline.</b> With date and hour as inputs, the GRU reaches 3.02 °C and a simple linear regression 3.16 °C."
       ]
     }
   },
