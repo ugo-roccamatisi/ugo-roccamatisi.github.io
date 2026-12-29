@@ -107,8 +107,8 @@ const PROJECT_META = {
     en: { category: 'Optimisation · Reinforcement Learning', role: 'Six-person team project', summary: 'Comparing optimisation and reinforcement learning methods to plan the best routes for a fleet of vehicles.' }
   },
   prophet: {
-    fr: { category: 'Séries temporelles', role: 'Projet personnel', summary: 'Prévision de la consommation électrique de l’Est des États-Unis à partir de 20 ans de mesures horaires.' },
-    en: { category: 'Time series', role: 'Personal project', summary: 'Forecasting electricity demand in the eastern US from 20 years of hourly measurements.' }
+    fr: { category: 'Séries temporelles', role: 'Projet personnel', summary: 'Prévision de la consommation électrique de l’Est des États-Unis à partir de plus de 16 ans de mesures horaires.' },
+    en: { category: 'Time series', role: 'Personal project', summary: 'Forecasting electricity demand in the eastern US from more than 16 years of hourly measurements.' }
   },
   tpgpt: {
     fr: { category: 'Deep learning', role: 'Travaux pratiques, Centrale Lille', summary: 'Construction d’un petit GPT pièce par pièce pour comprendre le mécanisme d’attention, puis comparaison avec GPT-2.' },

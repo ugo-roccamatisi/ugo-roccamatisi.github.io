@@ -330,38 +330,38 @@ window.PROJECTS = [
     gallery: [
       { src: "images/projects/pjm-map.webp", fr: "Le réseau PJM Interconnection, dans l'Est des États-Unis", en: "The PJM Interconnection grid in the eastern US" },
       { src: "images/projects/prophet-forecast.webp", fr: "Mars 2017 : prédiction vs réalité", en: "March 2017: forecast vs reality" },
-      { src: "images/projects/prophet-histo.webp", fr: "20 ans de données et zone de prévision", en: "20 years of data and the forecast zone" },
+      { src: "images/projects/prophet-histo.webp?v=2", fr: "De 2002 à 2018 : données d'entraînement et zone de prévision", en: "2002 to 2018: training data and forecast zone" },
       { src: "images/projects/prophet-saison.webp", fr: "Composantes apprises : tendance et saisonnalités", en: "Learned components: trend and seasonalities" }
     ],
     fr: {
       title: "Prévision de consommation électrique",
-      excerpt: "Prophet sur 20 ans de données horaires du réseau PJM : MAPE < 10 %.",
+      excerpt: "Prophet sur plus de 16 ans de données horaires du réseau PJM : MAPE de 9,7 %.",
       meta: "Projet personnel · 2023",
-      situation: "Projet personnel : 20 ans de consommation électrique horaire du réseau PJM Interconnection (Est des États-Unis, 25 000 à 60 000 MW), aux saisonnalités journalière, hebdomadaire et annuelle imbriquées.",
+      situation: "Projet personnel : plus de 16 ans de consommation électrique horaire (2002 à 2018) de la zone PJM East (Est des États-Unis, 14 500 à 62 000 MW), aux saisonnalités journalière, hebdomadaire et annuelle imbriquées.",
       task: "Construire une prévision robuste à ces saisonnalités multiples et aux effets calendaires, et l'évaluer rigoureusement.",
       actions: [
         "<b>Exploration.</b> Analyse exploratoire et décomposition de la série en tendance, saisonnalités et résidus.",
-        "<b>Modèle.</b> Entraînement d'un modèle Prophet, évalué sur une année complète de test (RMSE, MAE, MAPE).",
+        "<b>Modèle.</b> Entraînement d'un modèle Prophet, évalué sur 2 ans et 7 mois de test (RMSE, MAE, MAPE).",
         "<b>Jours fériés.</b> Comparaison contrôlée avec et sans les jours fériés américains."
       ],
       results: [
-        "<b>Précision.</b> MAPE (erreur moyenne absolue en pourcentage) de 9,7 % sur l'année de test, sous la barre des 10 %, soit une RMSE d'environ 4 100 MW pour une consommation moyenne de 31 000 MW.",
+        "<b>Précision.</b> MAPE (erreur moyenne absolue en pourcentage) de 9,7 % sur la période de test (janvier 2016 à août 2018), soit une RMSE d'environ 4 100 MW pour une consommation moyenne de 31 000 MW.",
         "<b>Jours fériés.</b> Gain marginal, mesuré et documenté, avec des pistes d'amélioration (météo comme variable explicative, gradient boosting)."
       ]
     },
     en: {
       title: "Electricity consumption forecasting",
-      excerpt: "Prophet on 20 years of hourly PJM grid data: MAPE < 10%.",
+      excerpt: "Prophet on more than 16 years of hourly PJM grid data: 9.7% MAPE.",
       meta: "Personal project · 2023",
-      situation: "Personal project: 20 years of hourly electricity consumption from the PJM Interconnection grid (eastern US, 25,000 to 60,000 MW), with nested daily, weekly and annual seasonalities.",
+      situation: "Personal project: more than 16 years of hourly electricity consumption (2002 to 2018) from the PJM East zone (eastern US, 14,500 to 62,000 MW), with nested daily, weekly and annual seasonalities.",
       task: "Build a forecast robust to these multiple seasonalities and calendar effects, and evaluate it rigorously.",
       actions: [
         "<b>Exploration.</b> Exploratory analysis and decomposition into trend, seasonalities and residuals.",
-        "<b>Model.</b> A Prophet model trained and evaluated on a full test year (RMSE, MAE, MAPE).",
+        "<b>Model.</b> A Prophet model trained and evaluated on a test period of 2 years and 7 months (RMSE, MAE, MAPE).",
         "<b>Holidays.</b> Controlled comparison with and without US public holidays."
       ],
       results: [
-        "<b>Accuracy.</b> MAPE (mean absolute percentage error) of 9.7% on the test year, below the 10% mark, i.e. an RMSE of about 4,100 MW for an average consumption of 31,000 MW.",
+        "<b>Accuracy.</b> MAPE (mean absolute percentage error) of 9.7% on the test period (January 2016 to August 2018), i.e. an RMSE of about 4,100 MW for an average consumption of 31,000 MW.",
         "<b>Holidays.</b> Marginal gain, measured and documented, with ideas for improvement (weather as an external regressor, gradient boosting)."
       ]
     }
