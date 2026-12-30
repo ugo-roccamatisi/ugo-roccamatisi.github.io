@@ -1,20 +1,20 @@
-# Ugo Roccamatisi — portfolio
+# Ugo Roccamatisi: personal website
 
 Source for [ugo-roccamatisi.github.io](https://ugo-roccamatisi.github.io), a
-bilingual portfolio covering aerospace engineering, physical modelling, data
-science and applied AI projects.
+bilingual personal site: machine learning applied to physical systems, with
+articles, projects and coursework.
 
 ## Structure
 
 ```text
 .
-├── index.html                 # Single-page portfolio
-├── assets/css/styles.css      # Components and responsive styling
-├── assets/js/scripts.js       # Rendering, language switch and project modal
-├── assets/js/projects-data.js # Detailed project case studies
-├── images/                    # Hero, logos, skills and project figures
-├── videos/                    # Short project demonstrations
-└── docs/                      # Public project reports
+├── index.html           # Single-page site, French and English
+├── assets/css/site.css  # Styling
+├── assets/js/site.js    # Language switch and direct links to a project
+├── assets/fonts/        # Source Sans 3 (SIL Open Font License)
+├── images/              # Portrait and project figures
+├── videos/              # Short project demonstrations
+└── docs/                # Articles and reports (PDF)
 ```
 
 ## Preview locally
