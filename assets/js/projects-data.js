@@ -369,38 +369,38 @@ window.PROJECTS = [
     ],
     fr: {
       title: "Transformers : un mini-GPT codé de A à Z",
-      excerpt: "Attention causale, GPT au niveau caractère, ablations et fine-tuning de GPT-2.",
+      excerpt: "Attention causale, GPT au niveau caractère et ablations.",
       meta: "Centrale Lille · travaux pratiques",
-      situation: "Travail pratique du cours de deep learning : comprendre un Transformer en le construisant pièce par pièce, puis comparer un modèle entraîné from scratch à un modèle pré-entraîné adapté.",
+      situation: "Travail pratique du cours de deep learning : comprendre un Transformer en le construisant pièce par pièce, puis préparer l'adaptation d'un modèle pré-entraîné, GPT-2.",
       task: "Implémenter un GPT causal au niveau caractère en PyTorch, l'entraîner sur Tiny Shakespeare, mesurer l'effet de chaque hyperparamètre et préparer le fine-tuning de GPT-2.",
       actions: [
         "Auto-attention causale construite d'abord tête par tête, puis en version multi-têtes vectorisée, avec un test de causalité sur les logits.",
         "GPT complet : embeddings de tokens et de positions, blocs Transformer pre-norm, génération autorégressive avec température.",
-        "Ablations une modification à la fois (learning rate, profondeur, nombre de têtes, contexte, dropout), puis fine-tuning de GPT-2 avec Hugging Face et comparaison en bits par caractère."
+        "Ablations une modification à la fois (learning rate, profondeur, nombre de têtes, contexte, dropout), puis écriture du code de fine-tuning de GPT-2 avec Hugging Face."
       ],
       results: [
         "Attention naïve et vectorisée identiques à 10⁻⁷ près ; les tokens futurs n'ont aucun effet sur les logits passés.",
         "Perte de validation de 2,31 pour le modèle de référence après 300 itérations, 2,21 avec un contexte de 16.",
         "En 300 itérations, ce qui accélère l'apprentissage (learning rate, contexte court, pas de dropout) compte bien plus que la capacité du modèle.",
-        "Chaîne de fine-tuning de GPT-2 validée de bout en bout."
+        "Fine-tuning de GPT-2 préparé mais pas encore exécuté : le code a été testé avec un petit modèle aléatoire."
       ]
     },
     en: {
       title: "Transformers: a mini-GPT from scratch",
-      excerpt: "Causal attention, a character-level GPT, ablations and GPT-2 fine-tuning.",
+      excerpt: "Causal attention, a character-level GPT and ablations.",
       meta: "Centrale Lille · coursework lab",
-      situation: "A deep learning lab: understanding a Transformer by building it piece by piece, then comparing a model trained from scratch with an adapted pre-trained model.",
+      situation: "A deep learning lab: understanding a Transformer by building it piece by piece, then preparing the adaptation of a pre-trained model, GPT-2.",
       task: "Implement a character-level causal GPT in PyTorch, train it on Tiny Shakespeare, measure the effect of each hyperparameter and set up GPT-2 fine-tuning.",
       actions: [
         "Causal self-attention built head by head first, then as a vectorised multi-head version, with a causality test on the logits.",
         "Full GPT: token and position embeddings, pre-norm Transformer blocks, autoregressive generation with temperature.",
-        "Ablations one change at a time (learning rate, depth, number of heads, context, dropout), then GPT-2 fine-tuning with Hugging Face, compared in bits per character."
+        "Ablations one change at a time (learning rate, depth, number of heads, context, dropout), then writing the GPT-2 fine-tuning code with Hugging Face."
       ],
       results: [
         "Naive and vectorised attention agree to within 10⁻⁷; future tokens have no effect on past logits.",
         "Validation loss of 2.31 for the reference model after 300 iterations, 2.21 with a context of 16.",
         "Within 300 iterations, what speeds up learning (learning rate, short context, no dropout) matters far more than model capacity.",
-        "GPT-2 fine-tuning pipeline validated end to end."
+        "GPT-2 fine-tuning prepared but not yet run: the code was tested with a small random model."
       ]
     }
   },

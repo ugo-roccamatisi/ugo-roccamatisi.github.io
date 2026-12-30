@@ -111,8 +111,8 @@ const PROJECT_META = {
     en: { category: 'Time series', role: 'Personal project', summary: 'Forecasting electricity demand in the eastern US from more than 16 years of hourly measurements.' }
   },
   tpgpt: {
-    fr: { category: 'Deep learning', role: 'Travaux pratiques, Centrale Lille', summary: 'Construction d’un petit GPT pièce par pièce pour comprendre le mécanisme d’attention, puis comparaison avec GPT-2.' },
-    en: { category: 'Deep learning', role: 'Coursework lab, Centrale Lille', summary: 'Building a small GPT piece by piece to understand attention, then comparing it with GPT-2.' }
+    fr: { category: 'Deep learning', role: 'Travaux pratiques, Centrale Lille', summary: 'Construction d’un petit GPT pièce par pièce pour comprendre le mécanisme d’attention, et mesure de l’effet de chaque réglage.' },
+    en: { category: 'Deep learning', role: 'Coursework lab, Centrale Lille', summary: 'Building a small GPT piece by piece to understand attention, and measuring the effect of each setting.' }
   },
   tprnn: {
     fr: { category: 'Deep learning · Séries temporelles', role: 'Travaux pratiques, Centrale Lille', summary: 'Prévision de la météo à Orly avec des réseaux récurrents (RNN, GRU, LSTM), jusqu’à 45 heures à l’avance.' },
