@@ -132,7 +132,7 @@ window.PROJECTS = [
     banner: "images/projects/saab-plane.webp",
     tech: ["Python", "SciPy", "Welch", "ruptures"],
     links: [
-      { href: "https://github.com/ugo-roccamatisi/saab-landing-analysis", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }
+      { href: "https://github.com/ugo-roccamatisi/saab-landing-analysis", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-Saab-340.pdf", label_fr: "Rapport", label_en: "Report (in French)" }
     ],
     gallery: [
       { src: "images/projects/saab-psd.webp", fr: "PSD de Welch post-toucher : les deux capteurs comparés", en: "Post-touchdown Welch PSD: both sensors compared" },
@@ -146,12 +146,12 @@ window.PROJECTS = [
       situation: "Données d'essai en vol du Saab 340 de Cranfield (8 minutes autour de l'atterrissage, ≈49 Hz) : deux accéléromètres indépendants, une centrale montée en galley et le capteur du centre de gravité de l'avion, qui ne racontent pas la même histoire, et un toucher invisible à l'œil nu dans l'accélération brute.",
       task: "Évaluer la fiabilité relative des deux capteurs par méthodes spectrales, puis dater précisément le toucher en fusionnant les canaux de l'enregistreur de vol (FDR).",
       actions: [
-        "Caractérisation spectrale (méthode de Welch, résolution Δf ≈ 0,38 Hz) : densités spectrales de puissance (PSD), cohérence inter-capteurs, spectrogrammes et niveaux vibratoires RMS (valeur efficace) par bandes, révélant une amplification locale du capteur galley (jusqu'à 14 fois la puissance du capteur de référence en hautes fréquences).",
+        "Caractérisation spectrale (méthode de Welch, résolution Δf ≈ 0,38 Hz) : densités spectrales de puissance (PSD), cohérence inter-capteurs, spectrogrammes et niveaux vibratoires RMS (valeur efficace) par bandes, révélant une amplification locale du capteur galley (jusqu'à 14 fois le niveau vibratoire du capteur de référence en hautes fréquences).",
         "Détection de rupture à noyau RBF (fonction de base radiale, bibliothèque ruptures) sur quatre canaux standardisés : altitude radio, sa dérivée, accélérations normale et longitudinale, sur une fenêtre de ±60 s.",
         "Analyse de sensibilité (sous-ensembles de canaux, balayage du paramètre du noyau) et réconciliation des deux estimations."
       ],
       results: [
-        "Toucher daté à ±0,02 s de résolution, cohérent avec l'altitude radio à 0 ft, corrigeant d'environ 5 s l'estimation naïve par pic d'amplitude.",
+        "Toucher daté vers 3 332 s, à une ou deux secondes près, quand l'altitude radio est proche de zéro. L'estimation naïve par pic d'amplitude arrive environ 5 s trop tard.",
         "Fiabilité des capteurs quantifiée bande par bande, méthodologie entièrement reproductible (tables de paramètres dans les notebooks)."
       ]
     },
@@ -162,12 +162,12 @@ window.PROJECTS = [
       situation: "Flight-test data from Cranfield's Saab 340 (8 minutes around landing, ≈49 Hz): two independent accelerometers, a galley-mounted IMU and the aircraft's centre-of-gravity sensor, telling different stories, and a touchdown invisible to the naked eye in the raw acceleration.",
       task: "Assess the relative reliability of both sensors with spectral methods, then precisely timestamp the touchdown by fusing flight data recorder (FDR) channels.",
       actions: [
-        "Spectral characterisation (Welch's method, Δf ≈ 0.38 Hz resolution): power spectral densities (PSD), inter-sensor coherence, spectrograms and band-limited RMS (root mean square) vibration levels, revealing local amplification at the galley sensor (up to 14 times the reference sensor's power at high frequencies).",
+        "Spectral characterisation (Welch's method, Δf ≈ 0.38 Hz resolution): power spectral densities (PSD), inter-sensor coherence, spectrograms and band-limited RMS (root mean square) vibration levels, revealing local amplification at the galley sensor (up to 14 times the reference sensor's vibration level at high frequencies).",
         "RBF (radial basis function) kernel change-point detection (ruptures library) on four standardised channels: radio altitude, its derivative, normal and longitudinal accelerations, within a ±60 s window.",
         "Sensitivity analysis (channel subsets, kernel parameter sweep) and reconciliation of the two estimates."
       ],
       results: [
-        "Touchdown timestamped at ±0.02 s resolution, consistent with radio altitude at 0 ft, correcting the naive amplitude-peak estimate by about 5 s.",
+        "Touchdown dated to around 3,332 s, within one or two seconds, when radio altitude is close to zero. The naive amplitude-peak estimate comes about 5 s too late.",
         "Sensor reliability quantified band by band, with a fully reproducible methodology (parameter tables in the notebooks)."
       ]
     }
@@ -233,7 +233,7 @@ window.PROJECTS = [
     id: "rsp",
     banner: "images/projects/vue-rsp.webp",
     tech: ["Python", "SciPy", "PyWavelets", "Jupyter", "NumPy"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/signal-representations-and-inverse-problems", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/signal-representations-and-inverse-problems", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-Signal-Images.pdf", label_fr: "Rapport", label_en: "Report (in French)" }],
     gallery: [
       { src: "images/projects/rsp-overview.webp", fr: "Vue d'ensemble des quatre travaux pratiques", en: "Overview of the four labs" },
       { src: "images/projects/rsp-spectrogram.webp", fr: "Analyse temps-fréquence : spectrogramme d'un enregistrement d'oiseau", en: "Time-frequency analysis: spectrogram of a bird recording" },
@@ -362,7 +362,7 @@ window.PROJECTS = [
     fit: "contain",
     banner: "images/projects/vue-tpgpt.webp",
     tech: ["Python", "PyTorch", "Hugging Face"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/mini-gpt-transformers", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/mini-gpt-transformers", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-Mini-GPT.pdf", label_fr: "Rapport", label_en: "Report (in French)" }],
     gallery: [
       { src: "images/projects/tpgpt-ablations.webp", fr: "Ablations : courbes de validation et effet de chaque modification", en: "Ablations: validation curves and effect of each change" },
       { src: "images/projects/tpgpt-loss.webp", fr: "Entraînement du mini-GPT de référence sur Tiny Shakespeare", en: "Training the reference mini-GPT on Tiny Shakespeare" }
@@ -478,7 +478,7 @@ window.PROJECTS = [
     id: "tpdec",
     banner: "images/projects/vue-tpdec.webp",
     tech: ["Python", "scikit-learn", "NumPy", "Matplotlib"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/decision-and-machine-learning", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/decision-and-machine-learning", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-Machine-Learning.pdf", label_fr: "Rapport", label_en: "Report (in French)" }],
     gallery: [
       { src: "images/projects/tp-decision.webp", fr: "Visages propres obtenus par ACP", en: "Eigenfaces obtained with PCA" },
       { src: "images/projects/tpdec-ridge.webp", fr: "Chemin de régularisation ridge : coefficients en fonction de α", en: "Ridge regularisation path: coefficients as a function of α" },
@@ -500,7 +500,7 @@ window.PROJECTS = [
       results: [
         "Chiffres 3 et 5 : 93,8 % de bonnes classifications en régression logistique et 97 % avec les k plus proches voisins (k = 11).",
         "Ridge : régularisation α ≈ 1,09 retenue par validation croisée, MSE de test de 0,52 contre 0,54 sans régularisation.",
-        "ACP : 123 composantes pour 95 % de la variance ; avec 50 composantes, la classification reste à 96,3 % (97,5 % sur les pixels bruts) pour un apprentissage environ six fois plus rapide.",
+        "ACP : 123 composantes pour 95 % de la variance ; avec 50 composantes, la classification reste à 96,3 % (97,5 % sur les pixels bruts) pour un apprentissage environ trois fois plus rapide.",
         "Quatre notebooks exécutés, avec leurs résultats et figures sauvegardés."
       ]
     },
@@ -518,7 +518,7 @@ window.PROJECTS = [
       results: [
         "Digits 3 and 5: 93.8% correctly classified with logistic regression and 97% with k-nearest neighbours (k = 11).",
         "Ridge: α ≈ 1.09 selected by cross-validation, test MSE of 0.52 versus 0.54 without regularisation.",
-        "PCA: 123 components for 95% of the variance; with 50 components, classification stays at 96.3% (97.5% on raw pixels) with training about six times faster.",
+        "PCA: 123 components for 95% of the variance; with 50 components, classification stays at 96.3% (97.5% on raw pixels) with training about three times faster.",
         "Four executed notebooks, with their results and figures saved."
       ]
     }
@@ -527,7 +527,7 @@ window.PROJECTS = [
     id: "tpest",
     banner: "images/projects/vue-tpest.webp",
     tech: ["Python", "NumPy", "SciPy", "scikit-learn"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-Estimation-Statistique.pdf", label_fr: "Rapport", label_en: "Report (in French)" }],
     gallery: [
       { src: "images/projects/tp-estimation.webp", fr: "Densité estimée par noyaux gaussiens (KDE 2D)", en: "Density estimated with Gaussian kernels (2D KDE)" },
       { src: "images/projects/tpest-em.webp", fr: "Algorithme EM : convergence de la log-vraisemblance et composantes du mélange", en: "EM algorithm: log-likelihood convergence and mixture components" },
@@ -577,7 +577,7 @@ window.PROJECTS = [
     fit: "contain",
     banner: "images/projects/tp-estimation-avancee.webp",
     tech: ["Python", "NumPy", "SciPy", "scikit-learn"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/advanced-statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/advanced-statistical-estimation", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-Statistique-Bayesienne.pdf", label_fr: "Rapport", label_en: "Report (in French)" }],
     gallery: [
       { src: "images/projects/tpestav-importance.webp", fr: "Monte Carlo standard et échantillonnage d'importance pour une probabilité rare", en: "Standard Monte Carlo and importance sampling for a rare-event probability" },
       { src: "images/projects/tpestav-mh.webp", fr: "Metropolis-Hastings : traces et histogrammes pour trois échelles de proposition", en: "Metropolis-Hastings: traces and histograms for three proposal scales" },
@@ -625,7 +625,7 @@ window.PROJECTS = [
     id: "tpopt",
     banner: "images/projects/vue-tpopt.webp",
     tech: ["Python", "NumPy", "Matplotlib"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/numerical-optimization", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/numerical-optimization", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-Optimisation.pdf", label_fr: "Rapport", label_en: "Report (in French)" }],
     gallery: [
       { src: "images/projects/tp-optimisation.webp", fr: "Trajet de la descente de gradient sur les lignes de niveau (C = 4)", en: "Gradient descent path over the level lines (C = 4)" },
       { src: "images/projects/tpopt-conditionnement.webp", fr: "Gradient à pas optimal : zigzag quand le conditionnement augmente (C = 8)", en: "Optimal-step gradient descent: zigzagging as conditioning worsens (C = 8)" },
