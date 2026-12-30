@@ -87,7 +87,7 @@ window.PROJECTS = [
     id: "bwb",
     banner: "images/projects/bwb-1.webp",
     tech: ["SolidWorks", "3DEXPERIENCE", "Star-CCM+", "OpenVSP", "EASA CS-25"],
-    links: [{ href: "https://github.com/ugo-roccamatisi/bwb-hydrogen-aircraft", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/memoire-BWB.pdf", label_fr: "Mémoire de projet", label_en: "Project report" }],
+    links: [{ href: "https://github.com/ugo-roccamatisi/bwb-hydrogen-aircraft", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/memoire-BWB.pdf", label_fr: "Mémoire individuel", label_en: "Individual thesis" }],
     gallery: [
       { src: "images/projects/bwb-2.webp", fr: "Coupe du turboréacteur BW-25", en: "BW-25 turbofan cross-section" },
       { src: "images/projects/bwb-3.webp", fr: "Nacelle et soufflante", en: "Nacelle and fan" },
@@ -107,7 +107,7 @@ window.PROJECTS = [
       ],
       results: [
         "<b>Soutenance.</b> Configuration défendue devant un jury d'experts de l'industrie.",
-        "<b>Rapport.</b> Mémoire de projet consultable ci-dessous."
+        "<b>Rapport.</b> Mémoire individuel sur l'intégration des moteurs, consultable ci-dessous."
       ]
     },
     en: {
@@ -123,7 +123,7 @@ window.PROJECTS = [
       ],
       results: [
         "<b>Review.</b> Configuration defended before a jury of industry experts.",
-        "<b>Report.</b> Project report available below."
+        "<b>Report.</b> Individual thesis on engine integration, available below."
       ]
     }
   },
@@ -200,7 +200,7 @@ window.PROJECTS = [
       task: "Piloter le pôle « prédiction » et transformer des données cliniques brutes en prévisions utiles aux soignants.",
       actions: [
         "<b>LLM local.</b> OpenHermes 2.5 (Mistral 7B) via llama.cpp, qui transforme automatiquement comptes rendus et notes cliniques en fiches structurées.",
-        "<b>Prédiction de la durée de séjour.</b> Classifieur XGBoost (avec réduction par ACP) en 7 catégories, entraîné sur 300 000 patients de la base MIMIC-IV et comparé à un réseau récurrent (TensorFlow).",
+        "<b>Prédiction de la durée de séjour.</b> Classifieur XGBoost (avec réduction par ACP) en 7 catégories, entraîné et testé sur 134 768 séjours de la base MIMIC-IV et comparé à un réseau récurrent (TensorFlow).",
         "<b>Coordination.</b> Pilotage du pôle prédiction et rédaction scientifique."
       ],
       results: [
@@ -218,7 +218,7 @@ window.PROJECTS = [
       task: "Lead the prediction team and turn raw clinical data into forecasts useful to caregivers.",
       actions: [
         "<b>Local LLM.</b> OpenHermes 2.5 (Mistral 7B) via llama.cpp, automatically turning clinical reports and notes into structured records.",
-        "<b>Length-of-stay prediction.</b> XGBoost classifier (with PCA reduction) over 7 categories, trained on 300,000 patients from the MIMIC-IV database and benchmarked against a recurrent network (TensorFlow).",
+        "<b>Length-of-stay prediction.</b> XGBoost classifier (with PCA reduction) over 7 categories, trained and tested on 134,768 stays from the MIMIC-IV database and benchmarked against a recurrent network (TensorFlow).",
         "<b>Coordination.</b> Led the prediction team and contributed to the scientific writing."
       ],
       results: [
@@ -640,7 +640,7 @@ window.PROJECTS = [
       situation: "Quatre travaux pratiques d'optimisation numérique, de la descente de gradient sur une fonction quadratique jusqu'à l'entraînement parcimonieux d'un petit réseau de neurones.",
       task: "Compléter les notebooks, dont les trois premiers étaient partiellement corrigés, réparer ce qui empêchait leur exécution et analyser la convergence de chaque méthode.",
       actions: [
-        "Descente de gradient à pas optimal et effet du conditionnement, puis recherche linéaire d'Armijo sur une fonction convexe régulière.",
+        "Descente de gradient à pas optimal et effet du conditionnement, puis recherche linéaire d'Armijo sur des fonctions à deux et trois variables.",
         "Méthode de Newton et approximation BFGS de l'inverse du Hessien ; problème sous contraintes traité par les conditions KKT, la méthode des points intérieurs et l'algorithme d'Uzawa.",
         "Régularisation L1 par ISTA, puis version stochastique pour entraîner un réseau NumPy 2-8-8-8-1 sur une classification en anneau."
       ],
@@ -658,7 +658,7 @@ window.PROJECTS = [
       situation: "Four numerical optimisation labs, from gradient descent on a quadratic function to sparse training of a small neural network.",
       task: "Complete the notebooks, the first three of which were partially solved, fix what prevented them from running and analyse the convergence of each method.",
       actions: [
-        "Optimal-step gradient descent and the effect of conditioning, then Armijo line search on a smooth convex function.",
+        "Optimal-step gradient descent and the effect of conditioning, then Armijo line search on functions of two and three variables.",
         "Newton's method and the BFGS inverse-Hessian approximation; a constrained problem solved with KKT conditions, the interior-point method and the Uzawa algorithm.",
         "L1 regularisation with ISTA, then a stochastic version to train a 2-8-8-8-1 NumPy network on a ring classification task."
       ],
