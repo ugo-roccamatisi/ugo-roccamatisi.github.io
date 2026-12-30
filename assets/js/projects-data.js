@@ -323,6 +323,51 @@ window.PROJECTS = [
     }
   },
   {
+    id: "prc",
+    fit: "contain",
+    banner: "images/projects/vue-prc.webp",
+    tech: ["Python", "CatBoost", "XGBoost", "pandas"],
+    links: [{ href: "https://github.com/ugo-roccamatisi/prc-data-challenge-2026", label_fr: "Dépôt GitHub", label_en: "GitHub repo" }, { href: "docs/rapport-PRC-Data-Challenge.pdf", label_fr: "Rapport (en anglais)", label_en: "Report" }],
+    gallery: [
+      { src: "images/projects/prc-fenetre.webp", fr: "L'heure de départ du parking donnée par l'aéroport reste toujours à une heure au plus de la dernière heure annoncée (traits rouges)", en: "The off-block time given by the airport always stays within one hour of the last filed time (red lines)" },
+      { src: "images/projects/prc-substitution.webp", fr: "Part des départs où l'heure réelle a été remplacée par l'heure prévue, par aéroport : 18 % à Rome (LIRF)", en: "Share of departures where the actual time was replaced by the scheduled one, by airport: 18% in Rome (LIRF)" }
+    ],
+    fr: {
+      title: "Prédire le temps de roulage des avions",
+      excerpt: "PRC Data Challenge 2026 : temps entre le parking et le décollage dans dix grands aéroports européens.",
+      meta: "PRC Data Challenge 2026, EUROCONTROL · participation en solo · sept. à oct. 2026",
+      situation: "Combien de temps un avion met-il entre son départ du parking et son décollage ? EUROCONTROL a posé la question dans une compétition internationale, avec plus de 2 millions de vols de 2025 dans dix grands aéroports européens. La phase finale se jouait en aveugle, sur des vols de 2026.",
+      task: "Construire un modèle qui se généralise à de nouveaux mois, sans le régler sur le classement public.",
+      actions: [
+        "<b>Comprendre les données.</b> Pour 4,8 % des départs, l'heure réelle a été remplacée par l'heure prévue. Et l'heure de l'aéroport ne s'écarte jamais de plus d'une heure de la dernière heure annoncée, ce qui permet de borner chaque prédiction.",
+        "<b>Un modèle à deux régimes.</b> Un classifieur repère les heures remplacées, et un mélange de CatBoost et de XGBoost prédit le roulage des autres vols.",
+        "<b>Valider honnêtement.</b> Réglages choisis sur deux mois mis de côté, puis erreur mesurée une seule fois sur deux autres mois."
+      ],
+      results: [
+        "<b>Erreur.</b> 348 s (RMSE) sur les deux mois de contrôle, contre 357 s pour ma version précédente, en partie réglée sur le classement public.",
+        "<b>D'où vient l'erreur.</b> Environ 40 % viennent de 26 vols aux horaires aberrants, qu'aucune donnée fournie ne permet de repérer. Sans eux, l'erreur est de 263 s.",
+        "<b>Compétition.</b> Classé parmi 95 équipes, sur 512 inscrites."
+      ]
+    },
+    en: {
+      title: "Predicting aircraft taxi-out time",
+      excerpt: "PRC Data Challenge 2026: time from stand to take-off at ten major European airports.",
+      meta: "PRC Data Challenge 2026, EUROCONTROL · solo entry · Sept. to Oct. 2026",
+      situation: "How long does an aircraft take between leaving its stand and taking off? EUROCONTROL asked this question in an international competition, with more than 2 million flights from 2025 at ten major European airports. The final phase was blind, on flights from 2026.",
+      task: "Build a model that generalises to new months, without tuning it on the public leaderboard.",
+      actions: [
+        "<b>Understanding the data.</b> For 4.8% of departures, the actual time was replaced by the scheduled one. And the airport time is never more than one hour away from the last filed time, which puts bounds on every prediction.",
+        "<b>A two-regime model.</b> A classifier spots the replaced times, and a blend of CatBoost and XGBoost predicts taxi time for the other flights.",
+        "<b>Honest validation.</b> Settings chosen on two held-out months, then the error measured only once on two other months."
+      ],
+      results: [
+        "<b>Error.</b> 348 s (RMSE) on the two control months, against 357 s for my previous version, partly tuned on the public leaderboard.",
+        "<b>Where the error comes from.</b> About 40% comes from 26 flights with aberrant times that nothing in the data can identify. Without them, the error is 263 s.",
+        "<b>Competition.</b> Ranked among 95 teams, out of 512 registered."
+      ]
+    }
+  },
+  {
     id: "prophet",
     banner: "images/projects/vue-prophet.webp",
     article: "docs/article-Electricite.pdf",

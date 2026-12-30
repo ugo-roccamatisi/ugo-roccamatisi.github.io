@@ -106,6 +106,10 @@ const PROJECT_META = {
     fr: { category: 'Optimisation · Apprentissage par renforcement', role: 'Projet en équipe de 6', summary: 'Comparaison de méthodes d’optimisation et d’apprentissage par renforcement pour organiser au mieux les tournées d’une flotte de véhicules.' },
     en: { category: 'Optimisation · Reinforcement Learning', role: 'Six-person team project', summary: 'Comparing optimisation and reinforcement learning methods to plan the best routes for a fleet of vehicles.' }
   },
+  prc: {
+    fr: { category: 'Données de vol · Machine learning', role: 'Participation en solo, EUROCONTROL', summary: 'Prédire le temps entre le parking et le décollage dans dix grands aéroports européens, pour une compétition d’EUROCONTROL.' },
+    en: { category: 'Flight data · Machine learning', role: 'Solo entry, EUROCONTROL', summary: 'Predicting the time from stand to take-off at ten major European airports, for a EUROCONTROL competition.' }
+  },
   prophet: {
     fr: { category: 'Séries temporelles', role: 'Projet personnel', summary: 'Prévision de la consommation électrique de l’Est des États-Unis à partir de plus de 16 ans de mesures horaires.' },
     en: { category: 'Time series', role: 'Personal project', summary: 'Forecasting electricity demand in the eastern US from more than 16 years of hourly measurements.' }
@@ -141,8 +145,8 @@ const PROJECT_META = {
 };
 // Domaine de chaque projet : fixe la couleur de sa catégorie et de son résultat
 // aero = bleu, ia = vert, signal = rouge, optim = jaune
-const PROJECT_DOMAIN = { btem: 'aero', bwb: 'aero', saab: 'aero', pinn: 'ia', chu: 'ia', rsp: 'signal', prophet: 'signal', vrp: 'optim', tpgpt: 'ia', tprnn: 'ia', tpfno: 'ia', tpdec: 'ia', tpest: 'stats', tpestav: 'stats', tpopt: 'optim' };
-const FEATURED_PROJECTS = ['btem', 'pinn', 'chu', 'bwb', 'vrp', 'prophet'];
+const PROJECT_DOMAIN = { btem: 'aero', bwb: 'aero', saab: 'aero', prc: 'aero', pinn: 'ia', chu: 'ia', rsp: 'signal', prophet: 'signal', vrp: 'optim', tpgpt: 'ia', tprnn: 'ia', tpfno: 'ia', tpdec: 'ia', tpest: 'stats', tpestav: 'stats', tpopt: 'optim' };
+const FEATURED_PROJECTS = ['btem', 'pinn', 'chu', 'bwb', 'prc', 'vrp', 'prophet'];
 const TP_PROJECTS = ['tpgpt', 'tprnn', 'tpfno', 'tpdec', 'saab', 'rsp', 'tpopt', 'tpest', 'tpestav'];
 const PROJECT_ORDER = [...FEATURED_PROJECTS, ...TP_PROJECTS];
 

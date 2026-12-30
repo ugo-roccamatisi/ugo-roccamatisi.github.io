@@ -323,3 +323,6 @@ section[id] { scroll-margin-top: 72px; }
 .proj-meta { display: flex; align-items: center; gap: 0.5rem; }
 .proj-article { padding: 0.1rem 0.6rem; border: 1px solid var(--outline); border-radius: 999px; background: #fff; color: var(--text); font-size: 0.75rem; font-weight: 500; line-height: 1.5; }
 .case-article { margin-top: 1.25rem; }
+
+/* Nombre impair de projets : la dernière carte prend toute la largeur */
+@media (min-width: 768px) { #featured-project-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
