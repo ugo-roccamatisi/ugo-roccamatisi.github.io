@@ -12,6 +12,7 @@ articles, projects and coursework.
 ├── assets/css/site.css  # Styling
 ├── assets/js/site.js    # Language switch and direct links to a project
 ├── assets/fonts/        # Source Sans 3 (SIL Open Font License)
+    Icons in the sidebar: Font Awesome Free 6 (CC BY 4.0), inlined in index.html
 ├── images/              # Portrait and project figures
 ├── videos/              # Short project demonstrations
 └── docs/                # Articles and reports (PDF)
