@@ -87,8 +87,8 @@ const PROJECT_META = {
     en: { category: 'Scientific AI · Thermal', role: 'Personal research project', summary: 'Neural networks guided by the heat equation to simulate a brake stack heating up and recover the braking energy.' }
   },
   saab: {
-    fr: { category: 'Données de vol · Signal', role: 'Travaux pratiques, Cranfield University', summary: 'Analyse des accéléromètres d’un Saab 340 pour dater à quelques centièmes de seconde près le moment où les roues touchent la piste.' },
-    en: { category: 'Flight data · Signal', role: 'Coursework, Cranfield University', summary: 'Analysing a Saab 340\'s accelerometers to pinpoint, to within a few hundredths of a second, when the wheels touch the runway.' }
+    fr: { category: 'Données de vol · Signal', role: 'Travaux pratiques, Cranfield University', summary: 'Analyse des accéléromètres d’un Saab 340 pour dater à une ou deux secondes près le moment où les roues touchent la piste.' },
+    en: { category: 'Flight data · Signal', role: 'Coursework, Cranfield University', summary: 'Analysing a Saab 340\'s accelerometers to pinpoint, to within one or two seconds, when the wheels touch the runway.' }
   },
   chu: {
     fr: { category: 'IA appliquée · Santé', role: 'Responsable du pôle prédiction', summary: 'Une IA locale qui lit les comptes rendus médicaux et prédit la durée d’hospitalisation, pour aider le CHU de Lille à anticiper l’arrivée des patients.' },
